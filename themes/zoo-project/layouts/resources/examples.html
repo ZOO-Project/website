@@ -1,155 +1,153 @@
 {{ define "main" }}
-<div class="zoo-default">
-  <div class="container">
-    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
-      <span class="zoo-title "><i class="icon-zoo-logo bfs"></i></span>
-    </div>
-    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
-      <h1 class="section-heading">ZOO examples</h1>
-      <h2 class="sub-heading">Get inspired</h2>
-      <div class="well well well-heading">
-	<p class="intnp">This is the <a href="http://zoo-project.org">ZOO-Project</a> examples section. Simple to advanced <a href="../../code/services/">ZOO-Services</a> are demonstrated here through various example WPS client applications. Check the source and get inspired !</p>
+<div class="zh zh-page zh-p-examples">
+
+  <section class="zh-hero">
+    <div class="container">
+      <div class="zh-hero-grid">
+        <div>
+          <p class="zh-eyebrow">Resources · Examples</p>
+          <h1 class="zh-title">ZOO-Project examples</h1>
+          <p class="zh-lead">Simple to advanced ZOO-Services, demonstrated through example WPS client applications. Open one, check its source and get inspired!</p>
+          <div class="zh-actions">
+            <a href="#examples" class="zh-btn zh-btn-primary">Browse the examples <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="M6 13l6 6 6-6"></path></svg></a>
+            <a href="../../code/services/" class="zh-btn zh-btn-outline">Discover ZOO-Services</a>
+          </div>
+        </div>
+        <div class="zh-card">
+          <h2 class="zh-h3">What powers the examples</h2>
+          <dl class="zh-p-examples-credits">
+            <div>
+              <dt><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="1"></rect><rect x="3" y="13" width="18" height="7" rx="1"></rect><path d="M7 7.5h.01M7 16.5h.01"></path></svg>WPS server</dt>
+              <dd><a href="{{ site.Params.docsURL }}kernel/">ZOO-Kernel</a> and its friends, the <a href="../../code/services/">ZOO-Services</a></dd>
+            </div>
+            <div>
+              <dt><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18"></path></svg>WPS client</dt>
+              <dd><a href="{{ site.Params.docsURL }}client/">ZOO-Client</a></dd>
+            </div>
+            <div>
+              <dt><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"></path><path d="M9 4v14M15 6v14"></path></svg>Webmapping</dt>
+              <dd><a href="http://openlayers.org">OpenLayers</a></dd>
+            </div>
+            <div>
+              <dt><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"></path><path d="M3 13l9 5 9-5"></path></svg>Base maps</dt>
+              <dd><a href="http://openstreetmap.org">OpenStreetMap</a></dd>
+            </div>
+            <div>
+              <dt><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"></path></svg>CSS</dt>
+              <dd><a href="https://getbootstrap.com">Bootstrap</a></dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </div>
-  </div>
-</div>
+  </section>
 
-<div class="bblocks">
- <div class="container">
-  <div class="row zserv">
-    <div class="col-md-12 col-xs-12 text-center">
-      <h2>Examples</h2>      
-    </div>
- </div>
- </div>
- </div>
-
-  <div class="zoo-content-npb">
+  <section class="zh-section zh-light" id="examples" aria-labelledby="examples-title">
     <div class="container">
-	<div class="row">
-
-	<div class="col-xs-18 col-sm-6 col-md-3">
-          <div class="thumbnail">
-            <img src="../../images/spatialtools.png" class="img-responsive" />
-              <div class="caption text-center">
-                <h4>OGR spatial tools</h4>                
-                <p class="text-center"><a href="https://old-www.zoo-project.org/examples/spatialtools.html" class="btn btn-zoo btn-lg" role="button"><i class="fa fa-eye"></i> view</a></p>
-            </div>
+      <h2 class="zh-h2" id="examples-title">Example applications</h2>
+      <p class="zh-intro">Five examples to open and explore, each built on a different open source library, and one more on the way.</p>
+      <div class="zh-grid">
+        <article class="zh-p-examples-card">
+          <img src="../../images/spatialtools.png" alt="Map of US states in the OGR spatial tools example" width="500" height="250" />
+          <div class="zh-p-examples-card-body">
+            <span class="zh-pill">OGR</span>
+            <h3 class="zh-card-title">OGR spatial tools</h3>
+            <a href="https://old-www.zoo-project.org/examples/spatialtools.html" class="zh-link">Open the example<span class="sr-only">: OGR spatial tools</span> <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"></path><path d="M20 4l-9 9"></path><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></a>
           </div>
-        </div>
-
-
-	<div class="col-xs-18 col-sm-6 col-md-3">
-          <div class="thumbnail">
-              <img src="../../images/gdal_profile.png" class="img-responsive" />
-              <div class="caption text-center">
-                <h4>GDAL profile</h4>                
-                <p class="text-center"><a href="https://old-www.zoo-project.org/examples/gdal_profile.html" class="btn btn-zoo btn-lg" role="button"><i class="fa fa-eye"></i> view</a></p>
-            </div>
+        </article>
+        <article class="zh-p-examples-card">
+          <img src="../../images/gdal_profile.png" alt="Screenshot of the GDAL profile example" width="500" height="250" />
+          <div class="zh-p-examples-card-body">
+            <span class="zh-pill">GDAL</span>
+            <h3 class="zh-card-title">GDAL profile</h3>
+            <a href="https://old-www.zoo-project.org/examples/gdal_profile.html" class="zh-link">Open the example<span class="sr-only">: GDAL profile</span> <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"></path><path d="M20 4l-9 9"></path><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></a>
           </div>
-        </div>
-
-        <div class="col-xs-18 col-sm-6 col-md-3">
-          <div class="thumbnail">
-              <img src="../../images/cgal.png" class="img-responsive" />
-              <div class="caption text-center">
-                <h4>CGAL triangulations</h4>
-                <p class="text-center"><a href="https://old-www.zoo-project.org/examples/cgal.html" class="btn btn-zoo btn-lg" role="button"><i class="fa fa-eye"></i> view</a></p>         
-            </div>
+        </article>
+        <article class="zh-p-examples-card">
+          <img src="../../images/cgal.png" alt="Screenshot of the CGAL triangulations example" width="500" height="250" />
+          <div class="zh-p-examples-card-body">
+            <span class="zh-pill">CGAL</span>
+            <h3 class="zh-card-title">CGAL triangulations</h3>
+            <a href="https://old-www.zoo-project.org/examples/cgal.html" class="zh-link">Open the example<span class="sr-only">: CGAL triangulations</span> <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"></path><path d="M20 4l-9 9"></path><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></a>
           </div>
-        </div>
-
-       <div class="col-xs-18 col-sm-6 col-md-3">
-          <div class="thumbnail">
-            <img src="../../images/otb-example.png" class="img-responsive" />
-              <div class="caption text-center">
-                <h4>OTB applications</h4>
-                <p class="text-center"><a href="https://old-www.zoo-project.org/examples/otb-example.html" class="btn btn-zoo btn-lg" role="button"><i class="fa fa-eye"></i> view</a> </p>         
-            </div>
+        </article>
+        <article class="zh-p-examples-card">
+          <img src="../../images/otb-example.png" alt="Screenshot of the OTB applications example" width="342" height="180" />
+          <div class="zh-p-examples-card-body">
+            <span class="zh-pill">Orfeo Toolbox</span>
+            <h3 class="zh-card-title">OTB applications</h3>
+            <a href="https://old-www.zoo-project.org/examples/otb-example.html" class="zh-link">Open the example<span class="sr-only">: OTB applications</span> <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"></path><path d="M20 4l-9 9"></path><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></a>
           </div>
-        </div>
-	
+        </article>
+        <article class="zh-p-examples-card">
+          <img src="../../images/saga-example.png" alt="Screenshot of the SAGA GIS example" width="808" height="398" />
+          <div class="zh-p-examples-card-body">
+            <span class="zh-pill">SAGA GIS</span>
+            <h3 class="zh-card-title">SAGA GIS examples</h3>
+            <a href="https://old-www.zoo-project.org/examples/saga-example.html" class="zh-link">Open the example<span class="sr-only">: SAGA GIS examples</span> <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"></path><path d="M20 4l-9 9"></path><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"></path></svg></a>
+          </div>
+        </article>
+        <article class="zh-p-examples-card zh-p-examples-soon">
+          <div class="zh-p-examples-slot" aria-hidden="true">Coming soon</div>
+          <div class="zh-p-examples-card-body">
+            <span class="zh-pill">GRASS GIS</span>
+            <h3 class="zh-card-title">GRASS GIS examples</h3>
+            <p class="zh-p-examples-status"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Coming soon</p>
+          </div>
+        </article>
+      </div>
     </div>
+  </section>
 
-<div class="row">
-
-        <div class="col-xs-18 col-sm-6 col-md-3">
-          <div class="thumbnail">
-            <img src="../../images/saga-example.png" class="img-responsive" />
-              <div class="caption text-center">
-                <h4>SAGA-GIS examples</h4>
-                <p class="text-center"><a href="https://old-www.zoo-project.org/examples/saga-example.html" class="btn btn-zoo btn-lg" role="button"><i class="fa fa-eye"></i> view</a> </p>
-            </div>
+  <section class="zh-section" aria-labelledby="featured-title">
+    <div class="container">
+      <div class="zh-p-examples-featured">
+        <figure class="zh-p-examples-shot">
+          <div><img src="../../images/spatialtools.png" alt="Map of US states in the OGR spatial tools example" width="500" height="250" /></div>
+          <figcaption>Powered by ZOO-Project, OGR, MapServer and OpenLayers.</figcaption>
+        </figure>
+        <div>
+          <p class="zh-eyebrow">Featured example</p>
+          <h2 class="zh-h2" id="featured-title">OGR spatial tools</h2>
+          <p>This map demonstrates the use of the ZOO-Project OGR base-vect-ops WPS services.</p>
+          <h3 class="zh-h3">How to use it</h3>
+          <ol class="zh-p-examples-steps">
+            <li><span aria-hidden="true">1</span>Click a feature and select a single geometry tool.</li>
+            <li><span aria-hidden="true">2</span>Then click another feature and select a multiple geometries tool.</li>
+          </ol>
+          <p class="zh-p-examples-label" id="single-tools">Single geometry tools</p>
+          <ul class="zh-p-examples-chips" aria-labelledby="single-tools">
+            <li>Buffer</li><li>Centroid</li><li>Convex hull</li><li>Boundary</li>
+          </ul>
+          <p class="zh-p-examples-label" id="multi-tools">Multiple geometries tools</p>
+          <ul class="zh-p-examples-chips" aria-labelledby="multi-tools">
+            <li>Union</li><li>Intersection</li><li>SymDifference</li><li>Difference</li>
+          </ul>
+          <p class="zh-p-examples-source">See how it is done in <a href="https://old-www.zoo-project.org/examples/assets/js/spatialtools-py.js"><code>spatialtools-py.js</code></a> and <a href="https://old-www.zoo-project.org/examples/assets/js/spatialtools-py-app.js"><code>spatialtools-py-app.js</code></a>.</p>
+          <div class="zh-actions">
+            <a href="https://old-www.zoo-project.org/examples/spatialtools.html" class="zh-btn zh-btn-primary">Open the example</a>
+            <a href="https://old-www.zoo-project.org/examples/assets/js/spatialtools-py-app.js" class="zh-btn zh-btn-outline"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"></path></svg> View source</a>
           </div>
+          <p class="zh-small zh-muted zh-p-examples-grant">This work was supported by a grant from the European Union's 7th Framework Programme (2007-2013) provided for the project PublicaMundi (GA no. 609608).</p>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="col-xs-18 col-sm-6 col-md-3">
-          <div class="thumbnail">
-            <img src="http://placehold.it/500x250/E0E0E0?text=Coming+soon">
-              <div class="caption text-center">
-                <h4>GRASS GIS stuff</h4>
-                <p class="text-center"><a href="../../examples/#.html" class="btn btn-zoo btn-lg" role="button"><i class="fa fa-eye"></i> coming soon</a> </p>                
-            </div>
-          </div>
+  <section class="zh-section zh-dark zh-p-examples-cta" aria-labelledby="build-title">
+    <div class="container">
+      <div class="zh-p-examples-cta-row">
+        <div>
+          <h2 class="zh-h2" id="build-title">Build your own</h2>
+          <p>Every example is a WPS client calling ZOO-Services. Start from the services, then use ZOO-Client to call them from your own application.</p>
         </div>
-
-
+        <div class="zh-actions">
+          <a href="../../code/services/" class="zh-btn zh-btn-accent">Explore ZOO-Services</a>
+          <a href="{{ site.Params.docsURL }}client/" class="zh-btn zh-btn-light">ZOO-Client documentation</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
 </div>
-
-
-</div>
-</div>
-
-<div id="credits" class="paper">
- <div class="container text-center">
-   <h1 class="content-heading">Credits</h1>
-   <div class="well text-center mtp">
-    <ul class="list-unstyled spg">
-<li>WPS Server: <a href="https://zoo-project.github.io/docs/kernel/">ZOO-Kernel</a> and <a href="../../code/services/"> friends</a></li>
-<li>WPS Client: <a href="https://zoo-project.github.io/docs/client/"> ZOO-Client</a></li>
-<li>Webmapping: <a href="http://openlayers.org"> OpenLayers</a></li>
-<li>Base maps: <a href="http://openstreetmap.org"> OpenStreetMap</a></li>
-<li>CSS: <a href="http://getbootsrap.com"> Bootstrap</a></li>
-   </div>
-  </div>
-</div>
-<script>
-$(function(){
-var shrinkHeader = 80;
-$(window).scroll(function() {
-	var scroll = getCurrentScroll();
-	if ( scroll >= shrinkHeader ) {
-		$('.navbar-brand').addClass('navbar-shrink');
-		$('.navbar-inverse').addClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"0 0 0 15px"});
-		$(".sun").show();
-	$('.navbar-lower').addClass('navbarlower-colored');
-	}
-	else{
-		$('.navbar-brand').removeClass('navbar-shrink');
-		$('.navbar-inverse').removeClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"25px 0 0 25px"});
-		$(".sun").hide();
-		$('.navbar-lower').removeClass('navbarlower-colored');
-	}
-});
-function getCurrentScroll() {
-	return window.pageYOffset;
-	}
-});
-
-$('.navbar-lower').affix({
-  offset: {top: 60}
-});	
-$('[data-toggle="tooltip"]').tooltip();
-
-
-
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-22830578-1');
-</script>
 {{ end }}

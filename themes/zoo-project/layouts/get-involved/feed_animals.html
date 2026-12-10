@@ -1,131 +1,85 @@
 {{ define "main" }}
-<div class="zoo-default">
-  <div class="container">
-    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
-      <span class="zoo-title "><i class="fa fa-thumbs-o-up bfs"></i></span>
-    </div>
-    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
-      <h1 class="section-heading">Feed the animals</h1>
-      <h2 class="sub-heading">ZOO-Project micro donations</h2>
-      <div class="well well well-heading">
-	<p class="intnp">There are many animals in the <a href="./Welcome">ZOO</a>. It takes time and energy to grow, feed and give support to all of them. Please consider a micro donation to help the <a href="./ZOO-Project/ZOO Tribe">ZOO-Tribe</a> enhancing and maintaining the ZOO-Project open source platform.</p>
+<div class="zh zh-page zh-p-feed_animals">
+
+  <section class="zh-hero">
+    <div class="container">
+      <div class="zh-hero-grid">
+        <div>
+          <p class="zh-eyebrow">Get involved · Micro donations</p>
+          <h1 class="zh-title">Feed the animals</h1>
+          <p class="zh-lead">There are many animals in the <a href="../../">ZOO</a>. It takes time and energy to grow, feed and support all of them.</p>
+          <p class="zh-muted">If you use ZOO-Project, please consider a micro donation. It helps the <a href="../../about/tribe/">ZOO-Tribe</a> enhance and maintain the open source platform.</p>
+          <form id="zh-fd-paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" rel="noopener">
+            <input type="hidden" name="cmd" value="_s-xclick">
+            <input type="hidden" name="hosted_button_id" value="TGUS33M9XWB66">
+            <button type="submit" class="zh-btn zh-btn-primary"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg>Donate with PayPal<span class="sr-only"> (opens in a new tab)</span></button>
+          </form>
+          <p class="zh-fd-note">Donations are handled by PayPal.</p>
+        </div>
+        <div class="zh-card">
+          <ul class="zh-fd-animals" aria-label="Some of the ZOO animals">
+            <li><img src="../../images/zoo-cheetah.png" alt="Cheetah" width="180" height="180"></li>
+            <li><img src="../../images/zoo-snake.png" alt="Snake" width="180" height="180"></li>
+            <li><img src="../../images/zoo-monkey.png" alt="Monkey" width="180" height="180"></li>
+            <li><img src="../../images/zoo-elephant.png" alt="Elephant" width="180" height="180"></li>
+            <li><img src="../../images/zoo-yak.png" alt="Yak" width="180" height="180"></li>
+            <li><img src="../../images/zoo-gnu.png" alt="Gnu" width="180" height="180"></li>
+            <li><img src="../../images/zoo-camel.png" alt="Camel" width="180" height="180"></li>
+            <li class="zh-fd-logo"><img src="../../images/zoo-simple.png" alt="ZOO-Project" width="240" height="240"></li>
+          </ul>
+          <p class="zh-fd-caption">Each one needs time and care from the ZOO-Tribe. Your donation helps feed them all.</p>
+        </div>
       </div>
     </div>
-  </div>
-</div>
+  </section>
 
-<div class="bblocks">
- <div class="container">
-  <div class="row zserv">
-    <div class="col-md-6 col-xs-12 mtp mbp text-center">
-      <h2><i class="fa fa-heart"></i> Using ZOO-Project ?</h2>
- 
-<div class="row text-center">
-  <div class="col-sm-12 col-md-12 text-center">
-<p class="mbp lp">Support us by donating via PayPal</p>
-<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-<input type="hidden" name="cmd" value="_s-xclick">
-<input type="hidden" name="hosted_button_id" value="TGUS33M9XWB66">
-<input type="image" src="http://www.paypalobjects.com/webstatic/mktg/logo/pp_cc_mark_74x46.jpg" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
-<img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
-</form>
- </div>
-</div>
-      
-    </div>
-    <div class="col-md-6 col-xs-12  mtp mbp">
-     <div class="row">
-       <div class="col-xs-4 col-md-3 text-center">
-	  <span class="zoo-animal ">
-	    <img src="../../images/zoo-cheetah.png" class="img-responsive circ">
-	  </span>
+  <section class="zh-section zh-dark" aria-labelledby="fd-using">
+    <div class="container">
+      <div class="zh-fd-cta">
+        <div>
+          <h2 class="zh-h2" id="fd-using">Using ZOO-Project?</h2>
+          <p>Support the ZOO-Tribe by donating via PayPal. A micro donation helps us keep enhancing and maintaining the platform you rely on.</p>
+        </div>
+        <button type="submit" form="zh-fd-paypal" class="zh-btn zh-btn-accent"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"></path></svg>Donate with PayPal<span class="sr-only"> (opens in a new tab)</span></button>
       </div>
-    <div class="col-xs-4 col-md-3 text-center">
-	 <span class="zoo-animal ">
-	    <img src="../../images/zoo-snake.png" class="img-responsive circ">
-	  </span>
     </div>
-    <div class="col-xs-4 col-md-3 text-center">
-	  <span class="zoo-animal ">
-	    <img src="../../images/zoo-monkey.png" class="img-responsive circ">
-	  </span>
-    </div>
+  </section>
 
-    <div class="col-xs-4 col-md-3 text-center">
-	  <span class="zoo-animal ">
-	    <img src="../../images/zoo-elephant.png" class="img-responsive circ">
-	  </span>
+  <section class="zh-section zh-light" aria-labelledby="fd-other">
+    <div class="container">
+      <h2 class="zh-h2" id="fd-other">Other ways to help</h2>
+      <p class="zh-intro">A donation is not the only way to support ZOO-Project. You can also give time, funding or knowledge.</p>
+      <div class="zh-grid">
+        <article class="zh-card">
+          <span class="zh-fd-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4"></path><path d="M16 8l4 4-4 4"></path><path d="M13.5 5l-3 14"></path></svg></span>
+          <h3 class="zh-card-title">Contribute</h3>
+          <p class="zh-small zh-muted">Join the ZOO-Tribe as a contributor. The contributor guide explains how to get started.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}contribute/index.html">Read the contributor guide →</a>
+        </article>
+        <article class="zh-card">
+          <span class="zh-fd-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"></ellipse><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"></path><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"></path></svg></span>
+          <h3 class="zh-card-title">Sponsor</h3>
+          <p class="zh-small zh-muted">Fund the maintenance, improvement and promotion of ZOO-Project, with yearly plans from 1000 € to 8000 €.</p>
+          <a class="zh-link" href="../../get-involved/sponsorship/">See the sponsorship plans →</a>
+        </article>
+        <article class="zh-card">
+          <span class="zh-fd-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"></path><path d="M22 9v6"></path></svg></span>
+          <h3 class="zh-card-title">Share knowledge</h3>
+          <p class="zh-small zh-muted">Universities, labs, institutes, schools and foundations can join our research and education efforts.</p>
+          <a class="zh-link" href="../../get-involved/knowledge_partners/">Become a knowledge partner →</a>
+        </article>
+      </div>
     </div>
+  </section>
 
-   <div class="col-xs-4 col-md-3 text-center">
-	  <span class="zoo-animal ">
-	    <img src="../../images/zoo-yak.png" class="img-responsive circ">
-	  </span>
-   </div>
-   <div class="col-xs-4 col-md-3 text-center">
-	  <span class="zoo-animal ">
-	    <img src="../../images/zoo-gnu.png" class="img-responsive circ">
-	  </span>
-   </div>
-   <div class="col-xs-4 col-md-3 text-center">
-	  <span class="zoo-animal ">
-	    <img src="../../images/zoo-camel.png" class="img-responsive circ">
-	  </span>
-   </div>
-    <div class="col-xs-4 col-md-3 text-center">
-	  <span class="zoo-animal ">
-	    <i class="icon-zoo-logo bfs"></i>
-	  </span>
-   </div>
-  </div>
- </div>
- </div>
- </div>
+  <section class="zh-section zh-fd-thanks" aria-labelledby="fd-thanks">
+    <div class="container">
+      <h2 class="zh-h2" id="fd-thanks">Thank you!</h2>
+      <p>Say hello to the ZOO-Tribe and follow the news of the project.</p>
+      <a class="zh-link" href="https://twitter.com/ZOO_Project">Follow @ZOO_Project on Twitter →</a>
+      <img class="zh-landscape" src="../../images/zoo-landscape.png" alt="" width="1000" height="300">
+    </div>
+  </section>
+
 </div>
-
-<div class="zoo-land">
-
-
-    <a class="bird hello" href="https://twitter.com/ZOO_Project" data-toggle="tooltip" title="Thank you !" target="_blank" style="display: inline;"></a>
-    <div class="logo-wrapper">
-      <img class="img-responsive ct" src="../../images/zoo-landscape.png" style="opacity: 1;">
-    </div>
-  </div>
-</div>
-<script>
-$(function(){
-var shrinkHeader = 80;
-$(window).scroll(function() {
-	var scroll = getCurrentScroll();
-	if ( scroll >= shrinkHeader ) {
-		$('.navbar-brand').addClass('navbar-shrink');
-		$('.navbar-inverse').addClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"0 0 0 15px"});
-		$(".sun").show();
-	$('.navbar-lower').addClass('navbarlower-colored');
-	}
-	else{
-		$('.navbar-brand').removeClass('navbar-shrink');
-		$('.navbar-inverse').removeClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"25px 0 0 25px"});
-		$(".sun").hide();
-		$('.navbar-lower').removeClass('navbarlower-colored');
-	}
-});
-function getCurrentScroll() {
-	return window.pageYOffset;
-	}
-});
-
-$('.navbar-lower').affix({
-  offset: {top: 60}
-});	
-$('[data-toggle="tooltip"]').tooltip();
-
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-22830578-1');
-</script>
 {{ end }}

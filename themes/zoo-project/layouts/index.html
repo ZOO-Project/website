@@ -1,152 +1,223 @@
 {{ define "main" }}
-<div class="zoo-home">
-  <div class="container">
-    <a id="birdc" class="bird" href="https://twitter.com/ZOO_Project" target="_blank">
-      <audio id="birdsound" preload="auto">
-  	<source src="../../audio/bird.mp3">
-  	<source src="../../audio/bird.ogg">
-      </audio>
-     </a>
-    <div class="logo-wrapper">
-      <img class="img-responsive ct" src="../../images/zoo-landscape2.png" />
-      <div class="col-xs-3" style="position:relative;height:0px;top:0px;left:75%;">
-        <img class="img-responsive ct" style="opacity: 1;z-index:100" src="https://raw.githubusercontent.com/OSGeo/osgeo/master/incubation/project/OSGeo_project.svg">
-      </div>
-    </div>
-  </div>
-</div>
-<div class="ground">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12 frt">
-	<h1 class="home-heading">Open WPS platform</h1>
-      </div>
-    </div>
-    <div class="row btm">
-      <div class="col-xs-12 col-sm-3 col-lg-3 text-center">
-      	<ul class="ch-grid">
-      	  <li>
-      	    <a href="https://zoo-project.github.io/docs/kernel/" class="ch-item ch-img-1">
-      	      <div class="ch-info-wrap ch-info-wrap-1">
-      		<div class="ch-info">
-      		  <div class="ch-info-front ch-img-1"></div>
-      		  <div class="ch-info-back ch-info-back-1">
-      		    <h3>ZOO</h3>
-      		    <p>KERNEL</p>
-      		  </div>
-      		</div>
-      	      </div>
-      	    </a>
-      	  </li>
-      	</ul>
-      	<h2 class="sub">WPS Server</h2>
-      	<p class="int"><a href="https://zoo-project.github.io/docs/kernel/">ZOO-Kernel</a> is a powerful server-side C Kernel able to manage and chain WPS services</p>
-      </div>
-      <div class="col-xs-12 col-sm-3 col-lg-3 text-center">
-      	<ul class="ch-grid">
-      	  <li>
-      	    <a href="https://zoo-project.github.io/docs/services/" class="ch-item ch-img-2">
-      	      <div class="ch-info-wrap ch-info-wrap-2">
-      		<div class="ch-info">
-      		  <div class="ch-info-front ch-img-2"></div>
-      		  <div class="ch-info-back">
-      		    <h3>ZOO</h3>
-      		    <p>SERVICES</p>
-      		  </div>
-      		</div>
-      	      </div>
-      	    </a>
-      	  </li>
-      	</ul>
-      	<h2 class="sub">WPS Services</h2>
-      	<p class="int"><a href="https://zoo-project.github.io/docs/services/">ZOO-Services</a> is a collection of ready to use WPS services based on open source libraries.  </p>
-      </div>
-       <div class="col-xs-12 col-sm-3 col-lg-3 text-center">
-       	 <ul class="ch-grid">
-       	   <li>
-       	     <a href="https://zoo-project.github.io/docs/api/" class="ch-item ch-img-3">
-       	       <div class="ch-info-wrap ch-info-wrap-3">
-       		 <div class="ch-info">
-       		   <div class="ch-info-front ch-img-3"></div>
-       		   <div class="ch-info-back">
-       		     <h3>ZOO</h3>
-       		     <p>API</p>
-		   </div>
-		 </div>
-	       </div>
-	     </a>
-	   </li>
-	 </ul>
-	 <h2 class="sub">WPS API</h2>
-         <p class="int"><a href="https://zoo-project.github.io/docs/api/">ZOO-API</a> is a server side Javascript API for creating and chaining WPS Services. </p>
-       </div>
+<div class="zh">
 
-  <div class="col-xs-12 col-sm-3 col-lg-3 text-center">
-       	 <ul class="ch-grid">
-       	   <li>
-       	     <a href="https://zoo-project.github.io/docs/client/" class="ch-item ch-img-4">
-       	       <div class="ch-info-wrap ch-info-wrap-4">
-       		 <div class="ch-info">
-       		   <div class="ch-info-front ch-img-4"></div>
-       		   <div class="ch-info-back">
-       		     <h3>ZOO</h3>
-       		     <p>Client</p>
-		   </div>
-		 </div>
-	       </div>
-	     </a>
-	   </li>
-	 </ul>
-	 <h2 class="sub">WPS Client</h2>
-         <p class="int"><a href="https://zoo-project.github.io/docs/client/">ZOO-Client</a> is a JavaScript library for interacting with WPS Services from web applications.</p>
-       </div>
-
-
-    </div>
-  </div>
-
-  <div class="ablock">
-    <h1 class="section-heading-w">Get started</h1>
+  <section class="zh-hero">
     <div class="container">
-      <div class="col-xs-12 col-sm-4 col-lg-4 text-center">
-          <a href="../../resources/download/"><span class="zoo-title-s"><i class="fa fa-download bfs bfsd"></i></span>
-          <h2 class="stl">Download</h2>
-         </a>
-      </div>
-      <div class="col-xs-12 col-sm-4 col-lg-4 text-center">
-          <a href="https://zoo-project.github.io/docs/install/"><span class="zoo-title-s"><i class="fa fa-wrench bfs bfsd"></i></span>
-          <h2 class="stl">Install</h2></a>
-      </div>
-      <div class="col-xs-12 col-sm-4 col-lg-4 text-center">
-	 <a href="#"><span class="zoo-title-s"><i class="fa fa-rocket bfs bfsd"></i></span>
-          <h2 class="stl">Execute</h2></a>
-      </div>
-    </div>
-  </div>
-
-  <div class="dblockp">
-   <div class="capecloud">
-    <div class="container">
-     <div class="row-centered">
-     <div class="col-xs-8 col-sm-5 col-md-5 col-lg-5 col-centered mtpp">
-            <div class="box">
-                <div class="box-icon">
-                    <img src="./images/zoo-sun-logo-big.png" class="img-responsive sunb" />
-                </div>
-		<h1 class="zoot">ZOO-Project</h1>
-
-            <div class="text-center"> <a href="./code/services" class="btn btn-warning btn-lg btnfc">500+ ready to use WPS</a></div>
-		       
-            </div>
+      <div class="zh-hero-grid">
+        <div>
+          <p class="zh-eyebrow">Open source · OGC certified · OSGeo community</p>
+          <h1 class="zh-title">Turn your geospatial code into standard web processing services</h1>
+          <a class="zh-osgeo" href="https://www.osgeo.org/projects/zoo-project/"><img src="./images/osgeo-project.svg" alt="OSGeo Project" width="156" height="60" /></a>
         </div>
+        <div>
+          <p class="zh-lead">ZOO-Project is an open source platform that publishes processing algorithms on the web. You write a service in the language you already use, describe its inputs and outputs in a short configuration file, and the ZOO-Kernel exposes it through the OGC standards WPS 1.0.0, WPS 2.0.0 and OGC API – Processes.</p>
+          <p class="zh-muted">Any compliant client — a desktop GIS, a web map or a script — can then discover the service, run it and fetch the results, without custom integration work.</p>
+          <div class="zh-actions">
+            <a href="#get-started" class="zh-btn zh-btn-primary">Get started</a>
+            <a href="./code/services/" class="zh-btn zh-btn-outline">Browse 700+ services</a>
+          </div>
+        </div>
+      </div>
+      <img class="zh-landscape" src="./images/zoo-landscape2.png" alt="Savanna landscape with a rising sun, elephants, a giraffe and a baobab tree" />
     </div>
-    </div>
-  </div>
-</div>
+  </section>
 
-<div style="width:100%;padding:10px;background:#83C849;color:#FFF;">
-<h3 class="text-center"><a href="http://mapmint.com"  style="color:#FFF;text-decoration:none;" target="_blank">check out mapmint.com for a 100% WPS driven SDI</a></h3>
+  <section class="zh-section zh-light">
+    <div class="container">
+      <div class="zh-why-grid">
+        <div>
+          <h2 class="zh-h2">Why a processing platform?</h2>
+          <p class="zh-muted">Most geospatial algorithms live in scripts, libraries and desktop tools. ZOO-Project gives them a web interface that other people and other software can use.</p>
+        </div>
+        <div>
+          <h3 class="zh-h3">Speak a common language</h3>
+          <p>Because ZOO follows OGC standards, the same service works with any client that implements WPS or OGC API – Processes. You do not write one connector per application.</p>
+        </div>
+        <div>
+          <h3 class="zh-h3">Reuse proven libraries</h3>
+          <p>ZOO-Services already wraps GDAL, GRASS GIS, Orfeo Toolbox, SAGA GIS and CGAL, so common operations are available as soon as the server is installed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="zh-section">
+    <div class="container">
+      <h2 class="zh-h2 zh-center">Five building blocks</h2>
+      <p class="zh-intro zh-center zh-muted">Use them together or one by one. The Kernel is the only required part: the others help you write services faster, call them from the browser and run workflows on Kubernetes.</p>
+      <div class="zh-blocks">
+        <article class="zh-card">
+          <ul class="ch-grid">
+            <li>
+              <a href="{{ site.Params.docsURL }}kernel/" class="ch-item ch-img-1" tabindex="-1" aria-hidden="true">
+                <div class="ch-info-wrap ch-info-wrap-1">
+                  <div class="ch-info">
+                    <div class="ch-info-front ch-img-1"></div>
+                    <div class="ch-info-back ch-info-back-1">
+                      <h3>ZOO</h3>
+                      <p>KERNEL</p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+          </ul>
+          <h3 class="zh-card-title">ZOO-Kernel</h3>
+          <p class="zh-card-tag">The WPS server, written in C</p>
+          <p class="zh-small">Receives requests, checks the inputs against each service description, runs the code and returns the result. It handles synchronous and asynchronous execution and can chain several services into one workflow.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}kernel/">Read the Kernel docs →</a>
+        </article>
+        <article class="zh-card">
+          <ul class="ch-grid">
+            <li>
+              <a href="{{ site.Params.docsURL }}services/" class="ch-item ch-img-2" tabindex="-1" aria-hidden="true">
+                <div class="ch-info-wrap ch-info-wrap-2">
+                  <div class="ch-info">
+                    <div class="ch-info-front ch-img-2"></div>
+                    <div class="ch-info-back">
+                      <h3>ZOO</h3>
+                      <p>SERVICES</p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+          </ul>
+          <h3 class="zh-card-title">ZOO-Services</h3>
+          <p class="zh-card-tag">More than 700 ready-to-use services</p>
+          <p class="zh-small">A catalogue of processing services built on open source libraries: reprojection, raster algebra, vector geometry, image classification and more. Install them and they are immediately exposed by the Kernel.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}services/">Browse the catalogue →</a>
+        </article>
+        <article class="zh-card">
+          <ul class="ch-grid">
+            <li>
+              <a href="{{ site.Params.docsURL }}api/" class="ch-item ch-img-3" tabindex="-1" aria-hidden="true">
+                <div class="ch-info-wrap ch-info-wrap-3">
+                  <div class="ch-info">
+                    <div class="ch-info-front ch-img-3"></div>
+                    <div class="ch-info-back">
+                      <h3>ZOO</h3>
+                      <p>API</p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+          </ul>
+          <h3 class="zh-card-title">ZOO-API</h3>
+          <p class="zh-card-tag">Server-side JavaScript</p>
+          <p class="zh-small">Write new services in JavaScript on the server and chain existing ones. Useful when a process is a sequence of steps — for example buffer, then intersect, then compute statistics.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}api/">Read the API docs →</a>
+        </article>
+        <article class="zh-card">
+          <ul class="ch-grid">
+            <li>
+              <a href="{{ site.Params.docsURL }}client/" class="ch-item ch-img-4" tabindex="-1" aria-hidden="true">
+                <div class="ch-info-wrap ch-info-wrap-4">
+                  <div class="ch-info">
+                    <div class="ch-info-front ch-img-4"></div>
+                    <div class="ch-info-back">
+                      <h3>ZOO</h3>
+                      <p>CLIENT</p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </li>
+          </ul>
+          <h3 class="zh-card-title">ZOO-Client</h3>
+          <p class="zh-card-tag">A JavaScript library for web apps</p>
+          <p class="zh-small">Builds the requests, sends them to any WPS server and parses the responses, so a web map can offer processing tools to its users with a few lines of code.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}client/">Read the Client docs →</a>
+        </article>
+      </div>
+      <article class="zh-card zh-card-dru">
+        <ul class="ch-grid">
+          <li>
+            <a href="./cloud-native/" class="ch-item ch-img-5" tabindex="-1" aria-hidden="true">
+              <div class="ch-info-wrap ch-info-wrap-5">
+                <div class="ch-info">
+                  <div class="ch-info-front ch-img-5"></div>
+                  <div class="ch-info-back">
+                    <h3>ZOO</h3>
+                    <p>DRU</p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </li>
+        </ul>
+        <div class="zh-dru-body">
+          <p class="zh-badges"><span class="zh-badge">New</span><span class="zh-badge zh-badge-outline">Cloud native</span></p>
+          <h3 class="zh-dru-title">ZOO-Project-DRU</h3>
+          <p class="zh-card-tag">Cloud Native, Interoperable Workflow Deployment &amp; Execution</p>
+          <p>The Kernel with the OGC API – Processes – Part 2 draft: deploy CWL Application Packages as new processes while the server runs, and execute them on Kubernetes with Calrissian, Argo Workflows or WES. Installed with a Helm chart.</p>
+          <p class="zh-dru-links"><a class="zh-link" href="./cloud-native/">Discover ZOO-Project-DRU →</a><a class="zh-link" href="{{ site.Params.docsURL }}kernel/dru.html">Read the DRU docs →</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="zh-section zh-dark">
+    <div class="container">
+      <h2 class="zh-h2">How it works, in three steps</h2>
+      <p class="zh-intro">Publishing a service does not require you to learn a web framework. The Kernel takes care of HTTP, standards and job management.</p>
+      <ol class="zh-steps">
+        <li>
+          <span class="zh-step-num" aria-hidden="true">1</span>
+          <h3 class="zh-h3">Write the function</h3>
+          <p>Use C, C++, Python, Java, JavaScript, Node.js, PHP, Perl, Ruby, R, C# or Fortran. Your function receives the inputs and fills in the outputs — nothing more.</p>
+        </li>
+        <li>
+          <span class="zh-step-num" aria-hidden="true">2</span>
+          <h3 class="zh-h3">Describe it</h3>
+          <p>A small configuration file lists the title, the inputs, the outputs and their formats. The Kernel uses it to validate requests and to document the service automatically.</p>
+        </li>
+        <li>
+          <span class="zh-step-num" aria-hidden="true">3</span>
+          <h3 class="zh-h3">Execute it from anywhere</h3>
+          <p>Clients list the processes, read their description and send execute requests. Long jobs run in the background; clients follow their status and download the results when they are ready.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="zh-section">
+    <div class="container">
+      <div class="zh-standards">
+        <div>
+          <h2 class="zh-h2">Built on open standards, certified by the OGC</h2>
+          <p>Standards are what let a service written today keep working with the clients of tomorrow. ZOO-Kernel implements OGC API – Processes and WPS, and is listed as certified compliant by the Open Geospatial Consortium.</p>
+          <p class="zh-muted">Certification means the server passed the official OGC test suite: clients can rely on the behaviour described in the standard.</p>
+        </div>
+        <ul class="zh-std-list">
+          <li><strong>OGC API – Processes Part 1: Core 1.0</strong><span>The modern, JSON and REST-based interface. Certified.</span></li>
+          <li><strong>WPS 2.0.2 and WPS 1.0.0</strong><span>The XML-based Web Processing Service standard, still used by many desktop clients. WPS 2.0.2 certified.</span></li>
+          <li><strong>OGC API – Processes Part 2: Deploy, Replace, Undeploy (draft)</strong><span>ZOO-Project-DRU implements this draft: deploy new processes at runtime as CWL application packages, executed on Kubernetes.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="zh-section zh-light" id="get-started">
+    <div class="container">
+      <h2 class="zh-h2 zh-center">Get started</h2>
+      <div class="zh-start">
+        <a class="zh-start-card" href="./resources/download/">
+          <h3 class="zh-card-title">Download →</h3>
+          <p class="zh-small">Get the source code of the latest release, or clone the main branch from GitHub. The main branch is tested on GNU/Linux and Windows.</p>
+        </a>
+        <a class="zh-start-card" href="{{ site.Params.docsURL }}install/">
+          <h3 class="zh-card-title">Install →</h3>
+          <p class="zh-small">Follow the installation guide for your platform: build from source, start it with Docker Compose, or deploy ZOO-Project-DRU on Kubernetes with its Helm chart.</p>
+        </a>
+        <a class="zh-start-card" href="./resources/examples/">
+          <h3 class="zh-card-title">Execute →</h3>
+          <p class="zh-small">Run your first process from a browser or with curl, then try the examples and workshops to write a service of your own.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
 </div>
 {{ end }}
-
-

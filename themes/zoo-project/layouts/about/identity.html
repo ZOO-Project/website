@@ -1,93 +1,91 @@
 {{ define "main" }}
-<div class="zoo-default">
-  <div class="container">
-    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
-      <span class="zoo-title "><i class="fa fa-paw bfs"></i></span>
-    </div>
-    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
-      <h1 class="section-heading">ZOO Identity</h1>
-      <h2 class="sub-heading">the ZOO Project footprint</h2>
-      <div class="well well well-heading">
-	<p class="intnp">This is the <a href="http://zoo-project.org">ZOO-Project</a> Identity section. Please use the following material for promoting or citing the <a href="http://zoo-project.org">ZOO-Project</a> open WPS platform. And don't forget to link back to our website ! Thank you.</p>
+<div class="zh zh-page zh-p-identity">
+
+  <section class="zh-hero">
+    <div class="container">
+      <div class="zh-hero-grid">
+        <div>
+          <p class="zh-eyebrow">About · Identity</p>
+          <h1 class="zh-title">ZOO-Project identity</h1>
+          <p class="zh-lead">Logos, a web badge, a web font, QR codes and citation guidelines: use this material to promote or cite the ZOO-Project open WPS platform.</p>
+          <p class="zh-muted">And don't forget to link back to our website. Thank you!</p>
+        </div>
+        <nav class="zh-card zh-p-identity-toc" aria-labelledby="toc-title">
+          <h2 class="zh-h3" id="toc-title">On this page</h2>
+          <ul>
+            <li><a href="#logos"><span>Logo images</span><span>two PNG files</span><span aria-hidden="true">→</span></a></li>
+            <li><a href="#badge"><span>Web badge</span><span>HTML markup</span><span aria-hidden="true">→</span></a></li>
+            <li><a href="#font"><span>Web font</span><span>CSS @font-face</span><span aria-hidden="true">→</span></a></li>
+            <li><a href="#qr"><span>QR codes</span><span>four colours</span><span aria-hidden="true">→</span></a></li>
+            <li><a href="#cite"><span>Citing ZOO-Project</span><span>naming and BibTeX</span><span aria-hidden="true">→</span></a></li>
+          </ul>
+        </nav>
       </div>
     </div>
-  </div>
-</div>
+  </section>
 
-<div class="bblocks">
- <div class="container">
-  <div class="row zserv">
-    <div class="col-md-12 col-xs-12 text-center">
-      <h2>Promote ZOO-Project !</h2>  
-    </div>
- </div>
- </div>
- </div>
-
-  <div class="zoo-content-npb">
+  <section class="zh-section zh-light" id="logos" aria-labelledby="logos-title">
     <div class="container">
-    <div class="row">
-    <div class="col-xs-12 col-sm-4 col-lg-4">
-   <h2 class="st"><i class="fa fa-image"></i> ZOO logo images</h2>
-   <p class="sp">The <a href="http://zoo-project.org">ZOO-Project</a> original logo represents the sunny african savannah with elephants, a giraf and a baobab tree. A simplified version of the logo is also commonly used with then sun only and the ZOO logo text on top of it.</p>
-
-   </div>
-    <div class="col-xs-3 col-sm-3 col-lg-3 text-center">
-     <a href="http://zoo-project.org/images/zoo-simple.png" target="_blank" title="ZOO-Project logo simple">
-    <div class="well well well-wht"> 
-      <img class="img-responsive center-block" src="../../images/zoo-simple.png" width="125" height="125" />
+      <h2 class="zh-h2" id="logos-title">Logo images</h2>
+      <p class="zh-intro">The original logo shows the sunny African savannah with elephants, a giraffe and a baobab tree. A simplified version, with only the sun and the ZOO logo text on top of it, is also commonly used.</p>
+      <div class="zh-p-identity-logos">
+        <article class="zh-card">
+          <div class="zh-p-identity-preview"><img src="../../images/zoo-simple.png" alt="ZOO-Project simple logo: the ZOO text above a rising sun" width="160" height="160" /></div>
+          <div class="zh-p-identity-file">
+            <div>
+              <h3 class="zh-card-title">Simple logo</h3>
+              <p class="zh-small zh-muted">PNG · 12 KB</p>
+            </div>
+            <a href="http://zoo-project.org/images/zoo-simple.png" class="zh-btn zh-btn-outline">Download PNG<span class="sr-only">: simple logo</span></a>
+          </div>
+        </article>
+        <article class="zh-card">
+          <div class="zh-p-identity-preview"><img src="../../images/zoo-landscape2.png" alt="ZOO-Project original logo: the African savannah with elephants, a giraffe and a baobab tree" width="1000" height="300" /></div>
+          <div class="zh-p-identity-file">
+            <div>
+              <h3 class="zh-card-title">Original logo</h3>
+              <p class="zh-small zh-muted">PNG · 1.2 MB</p>
+            </div>
+            <a href="http://zoo-project.org/images/zoo-landscape2.png" class="zh-btn zh-btn-outline">Download PNG<span class="sr-only">: original logo</span></a>
+          </div>
+        </article>
+      </div>
     </div>
-     </a>
-     <a href="http://zoo-project.org/images/zoo-simple.png" target="_blank" title="ZOO-Project logo simplified"><i class="fa fa-external-link "></i> ZOO-Project simple logo (PNG | 12 ko)</a>
-   </div>
-   <div class="col-xs-9 col-sm-5 col-lg-5 text-center">
-    <a href="http://zoo-project.org/images/zoo-landscape.png" target="_blank" title="ZOO-Project original logo">
-    <div class="well well well-wht"> 
-      <img class="img-responsive" src="../../images/zoo-landscape2.png" height="140" />
- </div>
-    </a>
- <a href="http://zoo-project.org/images/zoo-landscape2.png" target="_blank" title="ZOO-Project original logo"><i class="fa fa-external-link "></i> ZOO-Project logo (PNG | 118 ko)</a>
-    
-    </div>
-   <div class="col-xs-12 col-sm-12 col-lg-12">
-<hr class="mbp">
-</div>
+  </section>
 
-
- <div class="col-xs-12 col-sm-4 col-lg-4">
-   <h2 class="st"><i class="fa fa-code"></i> ZOO web badge</h2>
-   <p class="sp">Feel free to use the following markup for linking to <a href="http://zoo-project.org">ZOO-Project</a> from your website or blog.</p>
-   </div>
-    <div class="col-xs-3 col-sm-3 col-lg-8 text-center">
-<div class="row">
-<div class="col-md-3">
-<img src="http://zoo-project.org/images/zoo-simple.png" class="img-responsive img-thumbnail" width="120" height="120" alt="ZOO-Project, the Open WPS Platform" />
-</div>
-<div class="col-md-9">
-<pre class="language-markup"><code>&lt;a href='http://zoo-project.org/' target='_blank'&gt;
+  <section class="zh-section" id="badge" aria-labelledby="badge-title">
+    <div class="container">
+      <div class="zh-p-identity-split">
+        <div class="zh-p-identity-badge">
+          <div>
+            <h2 class="zh-h2" id="badge-title">Web badge</h2>
+            <p>Feel free to use the following markup to link to ZOO-Project from your website or blog.</p>
+          </div>
+          <img src="../../images/zoo-simple.png" alt="ZOO-Project, the Open WPS Platform" width="120" height="120" />
+        </div>
+        <div class="zh-p-identity-codebox">
+          <div class="zh-p-identity-codehead"><span>HTML</span><button type="button" class="zh-p-identity-copy" data-copy="badge-code" aria-label="Copy the badge markup" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"></path></svg></button></div>
+<pre class="zh-code zh-p-identity-wrap"><code id="badge-code">&lt;a href='http://zoo-project.org/' target='_blank'&gt;
  &lt;img src="http://zoo-project.org/images/zoo-simple.png" width="140" height="140" alt="ZOO-Project logo" /&gt;
-&lt;/a&gt;</code>
-</pre>
-</div>
-</div>
-   </div>
+&lt;/a&gt;</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<div class="col-xs-12 col-sm-12 col-lg-12">
-<hr class="mbp">
-</div>
-
- <div class="col-xs-12 col-sm-4 col-lg-4">
-   <h2 class="st"><i class="icon-zoo-logo"></i> ZOO web font</h2>
-   <p class="sp">The ZOO Web font allow to show the <a href="http://zoo-project.org">ZOO-Project</a> logo using the CSS <i>@font-face</i> rule. Feel free to download the ZOO-Project font and to adapt the following CSS and HTML markup for using it.</p>
-<p class="sp"> <a href="./fonts/ZOO-Project-font.tar.bz2" target="_blank"><i class="icon-zoo-logo"></i> Download the ZOO-Project font <i class="fa fa-external-link"></i></a></p>
-<p>
-<p class="sp"><i class="fa fa-code"></i> HTML</p>
-<pre class="language-markup"><code>&lt;i class="zoo-ZOO-Font"/&gt;&lt;/i&gt;</code></pre>
-</p>
-   </div>
-    <div class="col-xs-3 col-sm-3 col-lg-8 text-center">
-<p class="sp"><i class="fa  fa-css3"></i> CSS</p>
-<pre class="language-css"><code>@font-face {
+  <section class="zh-section zh-light" id="font" aria-labelledby="font-title">
+    <div class="container">
+      <div class="zh-p-identity-split zh-p-identity-top">
+        <div>
+          <h2 class="zh-h2" id="font-title">Web font</h2>
+          <p>The ZOO web font shows the ZOO-Project logo using the CSS <code>@font-face</code> rule. Download the font, then adapt the CSS and HTML markup below.</p>
+          <a href="https://old-www.zoo-project.org/fonts/ZOO-Project-font.tar.bz2" class="zh-btn zh-btn-primary"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg> Download the ZOO-Project font</a>
+          <p class="zh-p-identity-label">HTML</p>
+<pre class="zh-code zh-p-identity-snippet"><code>&lt;i class="zoo-ZOO-Font"/&gt;&lt;/i&gt;</code></pre>
+        </div>
+        <div class="zh-p-identity-codebox">
+          <div class="zh-p-identity-codehead"><span>CSS</span><button type="button" class="zh-p-identity-copy" data-copy="font-code" aria-label="Copy the CSS" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"></path></svg></button></div>
+<pre class="zh-code zh-p-identity-wrap"><code id="font-code">@font-face {
 	font-family: 'ZOO-Font';
 	src:url('fonts/ZOO-Font.eot');
 	src:url('fonts/ZOO-Font.eot') format('embedded-opentype'),
@@ -110,66 +108,63 @@
 .zoo-ZOO-Font:before {
 	content: "\e603";
 }</code></pre>
-   </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-   <div class="col-xs-12 col-sm-12 col-lg-12">
-<hr class="mbp">
-</div>
+  <section class="zh-section" id="qr" aria-labelledby="qr-title">
+    <div class="container">
+      <h2 class="zh-h2" id="qr-title">QR codes</h2>
+      <p class="zh-intro">These QR codes all encode <a href="http://zoo-project.org">http://zoo-project.org</a> and open that URL when scanned with a mobile device.</p>
+      <div class="zh-p-identity-qrs">
+        <figure>
+          <img src="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=4;bgcolor=FFFFFF;fgcolor=663e05;Text=http://zoo-project.org&RawDataOutput=QR" alt="Brown QR code for http://zoo-project.org" width="148" height="148" />
+          <figcaption>Brown · #663e05</figcaption>
+          <a href="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=16;bgcolor=FFFFFF;fgcolor=663e05;Text=http://zoo-project.org&RawDataOutput=QR" class="zh-link">Large version<span class="sr-only"> of the brown QR code</span> <span aria-hidden="true">→</span></a>
+        </figure>
+        <figure>
+          <img src="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=4;bgcolor=FFFFFF;fgcolor=9c8a71;Text=http://zoo-project.org&RawDataOutput=QR" alt="Taupe QR code for http://zoo-project.org" width="148" height="148" />
+          <figcaption>Taupe · #9c8a71</figcaption>
+          <a href="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=16;bgcolor=FFFFFF;fgcolor=9c8a71;Text=http://zoo-project.org&RawDataOutput=QR" class="zh-link">Large version<span class="sr-only"> of the taupe QR code</span> <span aria-hidden="true">→</span></a>
+        </figure>
+        <figure>
+          <img src="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=4;bgcolor=FFFFFF;fgcolor=fc9501;Text=http://zoo-project.org&RawDataOutput=QR" alt="Orange QR code for http://zoo-project.org" width="148" height="148" />
+          <figcaption>Orange · #fc9501</figcaption>
+          <a href="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=16;bgcolor=FFFFFF;fgcolor=fc9501;Text=http://zoo-project.org&RawDataOutput=QR" class="zh-link">Large version<span class="sr-only"> of the orange QR code</span> <span aria-hidden="true">→</span></a>
+        </figure>
+        <figure>
+          <img src="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=4;bgcolor=FFFFFF;fgcolor=fcbe01;Text=http://zoo-project.org&RawDataOutput=QR" alt="Yellow QR code for http://zoo-project.org" width="148" height="148" />
+          <figcaption>Yellow · #fcbe01</figcaption>
+          <a href="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=16;bgcolor=FFFFFF;fgcolor=fcbe01;Text=http://zoo-project.org&RawDataOutput=QR" class="zh-link">Large version<span class="sr-only"> of the yellow QR code</span> <span aria-hidden="true">→</span></a>
+        </figure>
+      </div>
+    </div>
+  </section>
 
-
-
-    <div class="col-xs-12 col-sm-4 col-lg-4">
-   <h2 class="st"><i class="fa fa-qrcode"></i> ZOO QR codes</h2>
-   <p class="sp">The following QR Codes all encrypt <a href="http://zoo-project.org">http://zoo-project.org</a> and should open that URL when scanned with an appropriate mobil device.</p>
-   </div>
-   <div class="col-xs-12 col-sm-8 col-lg-8">
-
-<div class="row">
-
-  <div class="col-xs-6 col-md-3">
-    <a href="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=16;bgcolor=FFFFFF;fgcolor=663e05;Text=http://zoo-project.org&RawDataOutput=QR" class="thumbnail thumbnailw" target="_blank">
-<img src="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=4;bgcolor=FFFFFF;fgcolor=663e05;Text=http://zoo-project.org&RawDataOutput=QR" alt="ZOO-Project QRCode">
-    </a>
-  </div>
-
-  <div class="col-xs-6 col-md-3">
-    <a href="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=16;bgcolor=FFFFFF;fgcolor=9c8a71;Text=http://zoo-project.org&RawDataOutput=QR" class="thumbnail thumbnailw" target="_blank">
-<img src="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=4;bgcolor=FFFFFF;fgcolor=9c8a71;Text=http://zoo-project.org&RawDataOutput=QR" alt="FOSS4G-E 2015 QRCode">
-    </a>
-  </div>
-
-  <div class="col-xs-6 col-md-3">
-    <a href="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=16;bgcolor=FFFFFF;fgcolor=fc9501;Text=http://zoo-project.org&RawDataOutput=QR" class="thumbnail thumbnailw" target="_blank">
-<img src="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=4;bgcolor=FFFFFF;fgcolor=fc9501;Text=http://zoo-project.org&RawDataOutput=QR" alt="FOSS4G-E 2015 QRCode">
-    </a>
-  </div>
-
-  <div class="col-xs-6 col-md-3">
-    <a href="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=16;bgcolor=FFFFFF;fgcolor=fcbe01;Text=http://zoo-project.org&RawDataOutput=QR" class="thumbnail thumbnailw" target="_blank">
-<img src="//www.geolabs.fr/cgi-bin/zoo_loader.cgi?service=WPS&version=1.0.0&request=Execute&Identifier=QREncode&DataInputs=size=4;bgcolor=FFFFFF;fgcolor=fcbe01;Text=http://zoo-project.org&RawDataOutput=QR" alt="FOSS4G-E 2015 QRCode">
-    </a>
-  </div>
-<hr class="mbp">
-</div>
-</div>
-
-   <div class="col-xs-12 col-sm-12 col-lg-12">
-<hr class="mbp">
-</div>
-
- <div class="col-xs-12 col-sm-4 col-lg-4">
-   <h2 class="st"><i class="fa fa-pencil"></i> Citing ZOO-Project</h2>
-   <p class="sp">Thank you for citing <a href="http://zoo-project.org">ZOO-Project</a> in your work or research and link back to our website.</p>
-
-<p class="bg-success pad green"><i class="fa fa-smile-o" ></i> Write <b>ZOO-Project</b> to cite ZOO-Project</p>
-<p class="bg-danger pad red"><i class="fa fa-warning" ></i> Don't write <i>ZOO</i>, <i>Zoo</i>, <i>ZOO project</i> or <i>Zoo WPS</i> to cite ZOO-Project !</p>
-
-
-   </div>
-    <div class="col-xs-12 col-sm-8 col-lg-8 mbp">
-<p class="sp"><i class="fa fa-newspaper-o"></i> <a href="http://link.springer.com/article/10.1007%2Fs12518-011-0070-0" target="_blank"> ZOO-Project: The open WPS platform <i class="fa fa-external-link"></i></a>
-<p class="sp">BibTeX</p>
-<pre class="latex"><code>@article{
+  <section class="zh-section zh-light" id="cite" aria-labelledby="cite-title">
+    <div class="container">
+      <div class="zh-p-identity-split zh-p-identity-top">
+        <div>
+          <h2 class="zh-h2" id="cite-title">Citing ZOO-Project</h2>
+          <p>Thank you for citing ZOO-Project in your work or research, and for linking back to our website.</p>
+          <div class="zh-p-identity-rule">
+            <svg class="green" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"></path></svg>
+            <p><strong>Write</strong> ZOO-Project</p>
+          </div>
+          <div class="zh-p-identity-rule">
+            <svg class="red" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+            <p><strong>Don't write</strong> <em>Zoo</em>, <em>ZOO project</em> or <em>Zoo WPS</em></p>
+          </div>
+        </div>
+        <div class="zh-card zh-p-identity-ref">
+          <p class="zh-eyebrow">Reference article</p>
+          <h3 class="zh-card-title">ZOO-Project: the open WPS platform</h3>
+          <p class="zh-small zh-muted">Fenoy G, Bozon N and Raghavan V · Applied Geomatics, vol. 5, no. 1, pp. 19-24 · Springer-Verlag, 2013</p>
+          <a href="http://link.springer.com/article/10.1007%2Fs12518-011-0070-0" class="zh-link">Read the article on Springer <span aria-hidden="true">→</span></a>
+          <div class="zh-p-identity-codebox">
+            <div class="zh-p-identity-codehead"><span>BibTeX</span><button type="button" class="zh-p-identity-copy" data-copy="bibtex-code" aria-label="Copy the BibTeX entry" hidden><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"></path></svg></button></div>
+<pre class="zh-code"><code id="bibtex-code">@article{
 year={2013},
 issn={1866-9298},
 journal={Applied Geomatics},
@@ -181,49 +176,46 @@ keywords={WPS, OGC, ZOO-Project, OSGeo},
 author={Fenoy G, Bozon N and Raghavan V},
 pages={19-24},
 language={English}
-}</code>
-</pre>
-
-   </div>
-</div>
-</div>
-</div>
-
-<div class="paper">
- <div class="container">
-  <div class="row tserv">
-   <div class="col-md-12 text-center">
-<div class="well text-center mtpm">
-         <h2 class="ccic">C <span>cba</span></h2>
-         <p class="spg">This material is released under the Creative Commons Attribution-ShareAlike 4.0 International Public License (<a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode" target="_blank">CC-BY-SA</a>).</p>
+}</code></pre>
+          </div>
         </div>
-</div>
-</div>
-</div>
-</div>
+      </div>
+      <p class="sr-only" role="status" id="identity-copy-status"></p>
+    </div>
+  </section>
 
-<div class="bblocks">
- <div class="container">
-  <div class="row tserv">
-   <div class="col-md-12 text-center">
-      <h1 class="stw"><a href="/docs/contribute/"> Get involved !</a></h1>
-     </div>
-   </div>
-</div>
+  <section class="zh-section zh-dark zh-p-identity-cta" aria-labelledby="license-title">
+    <div class="container">
+      <div class="zh-p-identity-cta-row">
+        <div>
+          <h2 class="zh-h2" id="license-title">Free to share and adapt</h2>
+          <p>This material is released under the Creative Commons Attribution-ShareAlike 4.0 International Public License (CC-BY-SA).</p>
+        </div>
+        <div class="zh-actions">
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode" class="zh-btn zh-btn-light">Read the CC-BY-SA license</a>
+          <a href="../../get-involved/" class="zh-btn zh-btn-accent">Get involved</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </div>
 <script>
-$('[data-toggle="tooltip"]').tooltip();
-$('.navbar-lower').affix({offset: {top: 60}});	
-
-$(document).ready(function() {
-    $("div.bhoechie-tab-menu>div.list-group>a").click(function(e) {
-        e.preventDefault();
-        $(this).siblings('a.active').removeClass("active");
-        $(this).addClass("active");
-        var index = $(this).index();
-        $("div.bhoechie-tab>div.bhoechie-tab-content").removeClass("active");
-        $("div.bhoechie-tab>div.bhoechie-tab-content").eq(index).addClass("active");
+/* Copy buttons: shown only when the Clipboard API is available. */
+(function ($) {
+  if (!navigator.clipboard) { return; }
+  $('.zh-p-identity-copy').prop('hidden', false).on('click', function () {
+    var $btn = $(this), code = document.getElementById($btn.data('copy'));
+    navigator.clipboard.writeText(code.textContent).then(function () {
+      $btn.addClass('is-copied');
+      $('#identity-copy-status').text('Copied to the clipboard.');
+      setTimeout(function () { $btn.removeClass('is-copied'); $('#identity-copy-status').text(''); }, 2000);
+    }, function () {
+      /* Copy refused by the browser: select the code so that it can be copied by hand. */
+      var range = document.createRange(), sel = window.getSelection();
+      range.selectNodeContents(code); sel.removeAllRanges(); sel.addRange(range);
     });
-});
+  });
+})(jQuery);
 </script>
 {{ end }}

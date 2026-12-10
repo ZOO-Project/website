@@ -1,167 +1,125 @@
-{{define "main"}}
+{{ define "main" }}
+<div class="zh zh-page zh-p-userguide">
 
-<div class="zoo-default">
-  <div class="container">
-    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
-      <span class="zoo-title "><i class="fa fa-book bfs"></i></span>
+  <section class="zh-hero">
+    <div class="container">
+      <div class="zh-hero-grid">
+        <div>
+          <p class="zh-eyebrow">Resources · Documentation</p>
+          <h1 class="zh-title">User guide</h1>
+          <p class="zh-lead">The official documentation of the ZOO-Project Open WPS Platform. It covers every ZOO-Project software component, from installation to advanced API usage.</p>
+          <p class="zh-muted">Written by the community, for the community, as a helpful reference for beginners and experienced users alike.</p>
+        </div>
+        <div class="zh-card zh-p-userguide-side">
+          <h2 class="zh-h3">Read the documentation</h2>
+          <p class="zh-small">Browse it online, section by section, from the documentation index.</p>
+          <div class="zh-actions">
+            <a class="zh-btn zh-btn-primary" href="{{ site.Params.docsURL }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13"></path><path d="M8 12h13"></path><path d="M8 18h13"></path><path d="M3 6h.01"></path><path d="M3 12h.01"></path><path d="M3 18h.01"></path></svg>Documentation index</a>
+          </div>
+          <p class="zh-p-userguide-note">Released under the Creative Commons Attribution-ShareAlike 4.0 license (<a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">CC BY-SA 4.0</a>).</p>
+        </div>
+      </div>
     </div>
-    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
-      <h1 class="section-heading">Documentation</h1>
-      <h2 class="sub-heading">ZOO-Project Docs</h2>
-      <div class="well well well-heading">
-	<p class="intnp">This is the <a href="./Welcome">ZOO-Project</a> Open WPS Platform official documentation. It provides a comprehensive guide to all aspects of using the ZOO-Project software components. This documentation is written by the community for the community and intends to be a helpful reference. <a href="https://zoo-project.github.io/docs/contribute/index.html">Get involved</a>!</p>
+  </section>
+
+  <section class="zh-section zh-light" aria-labelledby="ug-browse">
+    <div class="container">
+      <h2 class="zh-h2" id="ug-browse">Browse the documentation</h2>
+      <p class="zh-intro">Six sections, from your first steps to the reference of each ZOO-Project component.</p>
+
+      <h3 class="zh-p-userguide-group">Get started</h3>
+      <div class="zh-grid zh-grid-wide zh-p-userguide-start">
+        <article class="zh-card">
+          <span class="zh-p-userguide-badge"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></span>
+          <div>
+            <h4 class="zh-card-title">Introduction</h4>
+            <p>First steps with ZOO-Project.</p>
+            <a class="zh-link" href="{{ site.Params.docsURL }}intro.html">Read the introduction&nbsp;→</a>
+          </div>
+        </article>
+        <article class="zh-card">
+          <span class="zh-p-userguide-badge"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg></span>
+          <div>
+            <h4 class="zh-card-title">Installation</h4>
+            <p>The ZOO-Project installation guide.</p>
+            <a class="zh-link" href="{{ site.Params.docsURL }}install/">Read the installation guide&nbsp;→</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="zh-p-userguide-group">Components</h3>
+      <div class="zh-grid">
+        <article class="zh-card">
+          <img class="zh-p-userguide-animal" src="../../images/zoo-cheetah.png" alt="" width="88" height="88">
+          <h4 class="zh-card-title">ZOO-Kernel</h4>
+          <p class="zh-card-tag">The WPS server, written in C</p>
+          <p class="zh-small">Receives requests, checks the inputs, runs the services and returns the results, synchronously or asynchronously.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}kernel/">Read the Kernel docs&nbsp;→</a>
+        </article>
+        <article class="zh-card">
+          <img class="zh-p-userguide-animal" src="../../images/zoo-pinguin.png" alt="" width="88" height="88">
+          <h4 class="zh-card-title">ZOO-Services</h4>
+          <p class="zh-card-tag">More than 700 ready-to-use services</p>
+          <p class="zh-small">Processing services built on GDAL, GRASS GIS, Orfeo Toolbox, SAGA GIS and CGAL.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}services/">Read the Services docs&nbsp;→</a>
+        </article>
+        <article class="zh-card">
+          <img class="zh-p-userguide-animal" src="../../images/zoo-monkey.png" alt="" width="88" height="88">
+          <h4 class="zh-card-title">ZOO-API</h4>
+          <p class="zh-card-tag">Server-side JavaScript</p>
+          <p class="zh-small">Write new services in JavaScript on the server and chain existing ones.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}api/">Read the API docs&nbsp;→</a>
+        </article>
+        <article class="zh-card">
+          <img class="zh-p-userguide-animal" src="../../images/zoo-yak.png" alt="" width="88" height="88">
+          <h4 class="zh-card-title">ZOO-Client</h4>
+          <p class="zh-card-tag">A JavaScript library for web apps</p>
+          <p class="zh-small">Builds the requests, sends them to any WPS server and parses the responses.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}client/">Read the Client docs&nbsp;→</a>
+        </article>
       </div>
     </div>
-  </div>
+  </section>
+
+  <section class="zh-section" aria-labelledby="ug-learn">
+    <div class="container">
+      <h2 class="zh-h2" id="ug-learn">Learn by doing</h2>
+      <p class="zh-intro">Go further with the material from ZOO-Project workshops and talks, or start from a working example.</p>
+      <div class="zh-grid zh-p-userguide-learn">
+        <article class="zh-card">
+          <span class="zh-p-userguide-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M2 20h20"></path></svg></span>
+          <h3 class="zh-h3">Workshops</h3>
+          <p class="zh-small">Hands-on material from ZOO-Project workshops, available online.</p>
+          <a class="zh-link" href="../../resources/workshops/">See the workshops&nbsp;→</a>
+        </article>
+        <article class="zh-card">
+          <span class="zh-p-userguide-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8"></path><path d="M12 17v4"></path></svg></span>
+          <h3 class="zh-h3">Presentations</h3>
+          <p class="zh-small">Slides from ZOO-Project presentations at conferences and events.</p>
+          <a class="zh-link" href="../../resources/presentation/">See the presentations&nbsp;→</a>
+        </article>
+        <article class="zh-card">
+          <span class="zh-p-userguide-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"></path><path d="M8 6l-6 6 6 6"></path></svg></span>
+          <h3 class="zh-h3">Examples</h3>
+          <p class="zh-small">From simple demonstrations to advanced ZOO-Services, with their source code.</p>
+          <a class="zh-link" href="../../resources/examples/">See the examples&nbsp;→</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="zh-section zh-dark" aria-labelledby="ug-community">
+    <div class="container">
+      <div class="zh-p-userguide-band">
+        <div>
+          <h2 class="zh-h2" id="ug-community">Written by the community, for the community</h2>
+          <p>This documentation intends to be a helpful reference, and anyone can help improve it. The contributor guide explains how to get involved.</p>
+          <p class="zh-small">Released under the Creative Commons Attribution-ShareAlike 4.0 International Public License (<a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">CC BY-SA 4.0</a>).</p>
+        </div>
+        <a class="zh-btn zh-btn-light" href="{{ site.Params.docsURL }}contribute/">Read the contributor guide</a>
+      </div>
+    </div>
+  </section>
+
 </div>
-
-<div class="bblocks">
-<div class="container">
-  <div class="row dserv vertical-align">
-   <div class="col-md-12">
-      <div class="col-md-6">
-        <h2 class="din"><a href="https://zoo-project.github.io/docs/" class="doctoc mtm"><i class="fa fa-list"></i> Documentation index</a></h2>
-      </div>
-      <div class="col-md-6">
-        <a href="/docs/ZOO-Project.pdf" class="btn btn-warning btn-lg pull-right"><i class="fa fa-file-pdf-o"></i> <span class="hidden-xs">Download PDF</span></a>
-      </div>
-     </div>
-   </div>
-  </div>
-</div>
-
-
-<div class="paper">
-  <div class="container mbp">
-    <div class="row mtp">
-      <div class="col-xs-12 col-sm-4 col-lg-4 text-center mbpm">
-        <div class="ztdi text-center">
-          <a href="https://zoo-project.github.io/docs/intro.html"><span class="zoo-title-s"><i class="fa fa-info bfs bfsd"></i></span>
-          <h2 class="stlo">Introduction</h2>
-          <h3 class="stls">First steps with ZOO-Project</h3>
-         </a>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-4 col-lg-4 text-center mbpm">
-        <div class="ztdi text-center">
-          <a href="https://zoo-project.github.io/docs/install/"><span class="zoo-title-s"><i class="fa fa-wrench bfs bfsd"></i></span>
-          <h2 class="stlo">Installation</h2>
-          <h3 class="stls">ZOO-Project installation guide</h3>
-         </a>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-4 col-lg-4 text-center mbpm">
-        <div class="ztdim text-center">
-          <a href="https://zoo-project.github.io/docs/kernel/" class="k"><span class="zoo-title-s"><img src="http://zoo-project.org/images/zoo-cheetah.png" class="circ img-responsive" width="120" height="116" /></span>
-          <h2 class="stlo">ZOO-Kernel</h2>
-          <h3 class="stls">WPS server documentation</h3>
-         </a>
-        </div>
-      </div>
-</div>
-<div class="row mtp">
-      <div class="col-xs-12 col-sm-4 col-lg-4 text-center mbpm">
-        <div class="ztdim text-center">
-          <a href="https://zoo-project.github.io/docs/services/" class="s"><span class="zoo-title-s "><img src="http://zoo-project.org/images/zoo-pinguin.png" class="circ img-responsive"></span>
-          <h2 class="stlo">ZOO-Services</h2>
-          <h3 class="stls">WPS services documentation</h3>
-         </a>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-4 col-lg-4 text-center mbpm">
-        <div class="ztdim text-center">
-          <a href="https://zoo-project.github.io/docs/api/" class="a"><span class="zoo-title-s "><img src="http://zoo-project.org/images/zoo-monkey.png" class="circ img-responsive"></span>
-          <h2 class="stlo">ZOO-API</h2>
-          <h3 class="stls">WPS API documentation</h3>
-         </a>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-4 col-lg-4 text-center mbpm">
-        <div class="ztdim text-center">
-          <a href="https://zoo-project.github.io/docs/client/" class="c"><span class="zoo-title-s "><img src="http://zoo-project.org/images/zoo-yak.png" class="circ img-responsive"></span>
-          <h2 class="stlo">ZOO-Client</h2>
-          <h3 class="stls">WPS Client documentation</h3>
-         </a>
-        </div>
-      </div>
-</div>
-
-
-
-
-
-
-<div class="well text-center mtpm">
-         <h2 class="ccic">C <span>cba</span></h2>
-         <p class="spg">This document is released under the Creative Commons Attribution-ShareAlike 4.0 International Public License (<a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode" target="_blank">CC-BY-SA</a>).</p>
-        </div>
-</div>
-
-
-  </div>
-
-
-
-    <div class="bblocks">
- <div class="container">
-  <div class="row tserv">
-   <div class="col-md-12 text-center">
-      <h1 class="stw"><a href="https://zoo-project.github.io/docs/contribute/">Contributor Guide</a></h1>
-     </div>
-   </div>
-</div>
-</div>            
-<script>
-$(function(){
-var shrinkHeader = 80;
-$(window).scroll(function() {
-	var scroll = getCurrentScroll();
-	if ( scroll >= shrinkHeader ) {
-		$('.navbar-brand').addClass('navbar-shrink');
-		$('.navbar-inverse').addClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"0 0 0 15px"});
-		$(".sun").show();
-	$('.navbar-lower').addClass('navbarlower-colored');
-	
-	}
-	else{
-		$('.navbar-brand').removeClass('navbar-shrink');
-		$('.navbar-inverse').removeClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"25px 0 0 25px"});
-		$(".sun").hide();
-		$('.navbar-lower').removeClass('navbarlower-colored');
-	
-	}
-});
-function getCurrentScroll() {
-	return window.pageYOffset;
-	}
-});
-
-
-
-$('.navbar-lower').affix({
-  offset: {top: 60}
-});	
-
-$(".ztdim a.k").hover(function() { $(this).find('img').attr('src','/images/zoo-cheetah-w.png');},
-function () {$(this).find('img').attr('src', '/images/zoo-cheetah.png');});
-
-$(".ztdim a.s").hover(function() { $(this).find('img').attr('src','/images/zoo-pinguin-w.png');},
-function () {$(this).find('img').attr('src', '/images/zoo-pinguin.png');});
-
-$(".ztdim a.a").hover(function() { $(this).find('img').attr('src','/images/zoo-monkey-w.png');},
-function () {$(this).find('img').attr('src', '/images/zoo-monkey.png');});
-
-$(".ztdim a.c").hover(function() { $(this).find('img').attr('src','/images/zoo-yak-w.png');},
-function () {$(this).find('img').attr('src', '/images/zoo-yak.png');});
-
-
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-22830578-1');
-</script>
-
 {{ end }}

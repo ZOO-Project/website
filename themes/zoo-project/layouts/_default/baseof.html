@@ -14,32 +14,37 @@
 {{ end }}
 
 
+<script>
+/* Links to other sites open in a new tab, so the ZOO-Project page stays open.
+   ZOO-Project's own sites (zoo-project.org and its subdomains, and the
+   documentation on zoo-project.github.io) keep opening in the same tab.
+   Screen readers are told about the new tab by a hidden " (opens in a new tab)". */
+(function () {
+  function isZooSite(host) {
+    return host === location.hostname || host === 'zoo-project.org' ||
+      /\.zoo-project\.org$/.test(host) || host === 'zoo-project.github.io';
+  }
+  var links = document.querySelectorAll('a[href]');
+  for (var i = 0; i < links.length; i++) {
+    var a = links[i];
+    if ((a.protocol !== 'http:' && a.protocol !== 'https:') || isZooSite(a.hostname)) { continue; }
+    a.target = '_blank';
+    var rel = (a.getAttribute('rel') || '').split(/\s+/).filter(Boolean);
+    if (rel.indexOf('noopener') < 0) { rel.push('noopener'); }
+    a.setAttribute('rel', rel.join(' '));
+    if (!a.querySelector('.zh-newtab')) {
+      var hint = document.createElement('span');
+      hint.className = 'sr-only zh-newtab';
+      hint.textContent = ' (opens in a new tab)';
+      a.appendChild(hint);
+    }
+  }
+})();
+</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-22830578-1"></script> 
  <script>
-        $('.navbar-lower').affix({offset: {top: 60}});
         $('[data-toggle="tooltip"]').tooltip();
-        $(function(){
-        var shrinkHeader = 80;
-        $(window).scroll(function() {
-            var scroll = getCurrentScroll();
-            if ( scroll >= shrinkHeader ) {
-                $('.navbar-brand').addClass('navbar-shrink');
-                $('.navbar-inverse').addClass('navbar-colored');
-                $('.navbar-nav').css({"margin":"0 0 0 15px"});
-                $(".sun").show();
-            $('.navbar-lower').addClass('navbarlower-colored');
-            }
-            else{
-                $('.navbar-brand').removeClass('navbar-shrink');
-                $('.navbar-inverse').removeClass('navbar-colored');
-                $('.navbar-nav').css({"margin":"25px 0 0 25px"});
-                $(".sun").hide();
-                $('.navbar-lower').removeClass('navbarlower-colored');
-            }
-        });
-        function getCurrentScroll() {return window.pageYOffset;}
-        });
-        
+                
         
         $(document).ready(function () {
     $(".ct").animate({ opacity: 1 }, 3000, function () {

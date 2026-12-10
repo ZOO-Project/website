@@ -1,0 +1,203 @@
+{{ define "main" }}
+<div class="zh zh-cn">
+
+  <section class="zh-hero zh-cn-hero">
+    <div class="container">
+      <p class="zh-eyebrow">ZOO-Project-DRU · Cloud native</p>
+      <h1 class="zh-title">Cloud Native, Interoperable Workflow Deployment &amp; Execution</h1>
+      <div class="zh-hero-grid zh-cn-hero-grid">
+        <div>
+          <p class="zh-lead">ZOO-Project-DRU runs ZOO-Project on Kubernetes. It implements the draft OGC API – Processes – Part 2: Deploy, Replace, Undeploy, so an application packaged in CWL becomes a new process at runtime and runs as containers on your cluster.</p>
+          <p class="zh-muted">Clients keep using the standard OGC API – Processes interface to list, describe and execute processes, whether a process is a C function or a multi-step workflow.</p>
+          <div class="zh-actions">
+            <a href="https://artifacthub.io/packages/helm/zoo-project/zoo-project-dru" class="zh-btn zh-btn-primary">Deploy with Helm</a>
+            <a href="{{ site.Params.docsURL }}kernel/dru.html" class="zh-btn zh-btn-outline">Read the documentation</a>
+          </div>
+        </div>
+        <figure class="zh-cn-stack" role="img" aria-label="A CWL Application Package is deployed to the ZOO-Kernel, which runs it on a Kubernetes cluster with Calrissian or Argo Workflows, or on an HPC cluster through WES">
+          <div class="zh-cn-layer zh-cn-layer-app">
+            <span class="zh-cn-kicker">Your application</span>
+            <span class="zh-cn-name">CWL Application Package</span>
+            <span class="zh-cn-chips"><code>cwl+yaml</code><code>cwl+json</code><code>ogcapppkg+json</code></span>
+          </div>
+          <svg class="zh-cn-arrow" aria-hidden="true" width="24" height="28" viewBox="0 0 24 28" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v18"></path><path d="M6 16l6 6 6-6"></path></svg>
+          <div class="zh-cn-layer zh-cn-layer-dark">
+            <span class="zh-cn-kicker">Server</span>
+            <span class="zh-cn-name">ZOO-Kernel · OGC API – Processes</span>
+            <span class="zh-cn-chips"><span class="zh-cn-pill">Deploy</span><span class="zh-cn-pill">Replace</span><span class="zh-cn-pill">Undeploy</span><span class="zh-cn-pill">Execute</span></span>
+          </div>
+          <div class="zh-cn-targets">
+            <div class="zh-cn-target">
+              <svg class="zh-cn-arrow" aria-hidden="true" width="24" height="28" viewBox="0 0 24 28" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v18"></path><path d="M6 16l6 6 6-6"></path></svg>
+              <div class="zh-cn-layer zh-cn-layer-darker">
+                <span class="zh-cn-kicker">Cluster</span>
+                <span class="zh-cn-name">Kubernetes</span>
+                <span class="zh-cn-chips"><span class="zh-cn-pill zh-cn-pill-accent">Calrissian</span><span class="zh-cn-pill zh-cn-pill-accent">Argo Workflows</span></span>
+              </div>
+            </div>
+            <div class="zh-cn-target">
+              <svg class="zh-cn-arrow" aria-hidden="true" width="24" height="28" viewBox="0 0 24 28" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v18"></path><path d="M6 16l6 6 6-6"></path></svg>
+              <div class="zh-cn-layer zh-cn-layer-darker">
+                <span class="zh-cn-kicker">Cluster</span>
+                <span class="zh-cn-name">HPC</span>
+                <span class="zh-cn-chips"><span class="zh-cn-pill zh-cn-pill-accent">WES</span></span>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="zh-section zh-light" aria-labelledby="dru-ops">
+    <div class="container">
+      <h2 class="zh-h2" id="dru-ops">Deploy, Replace, Undeploy</h2>
+      <p class="zh-intro zh-muted">Three operations defined by OGC API – Processes – Part 2, a draft OGC standard. They sit next to the Part 1 endpoints that every client already knows.</p>
+      <div class="zh-blocks">
+        <article class="zh-card">
+          <code class="zh-cn-method">POST /processes</code>
+          <h3 class="zh-card-title">Deploy</h3>
+          <p class="zh-small zh-muted">Send a CWL Application Package. The server creates a new process and lists it with the others.</p>
+        </article>
+        <article class="zh-card">
+          <code class="zh-cn-method">PUT /processes/{processId}</code>
+          <h3 class="zh-card-title">Replace</h3>
+          <p class="zh-small zh-muted">Send a new version of the package to update a process that was deployed through the API.</p>
+        </article>
+        <article class="zh-card">
+          <code class="zh-cn-method">DELETE /processes/{processId}</code>
+          <h3 class="zh-card-title">Undeploy</h3>
+          <p class="zh-small zh-muted">Remove a process that was deployed through the API. It disappears from the list of processes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="zh-section zh-dark zh-cn-cwl" aria-labelledby="dru-cwl">
+    <div class="container">
+      <div class="zh-standards">
+        <div>
+          <h2 class="zh-h2" id="dru-cwl">Reproducible and scalable with CWL</h2>
+          <p>Processes deployed on ZOO-Project-DRU are written in the <a href="https://www.commonwl.org/">Common Workflow Language (CWL)</a>, an open standard for describing how to run command-line tools and connect them into workflows.</p>
+          <ul class="zh-cn-points">
+            <li>
+              <h3 class="zh-h3">Reproducible</h3>
+              <p>Each tool names the container image it runs in, with its version, and declares its inputs and outputs. The same package runs the same software on a laptop and on the cluster, so results can be reproduced.</p>
+            </li>
+            <li>
+              <h3 class="zh-h3">Scalable</h3>
+              <p>Each step runs in its own container. With Calrissian, independent steps, and each element of a scattered step, run in parallel as separate pods, within the CPU and memory limits you set.</p>
+            </li>
+            <li>
+              <h3 class="zh-h3">Portable</h3>
+              <p>CWL is not a ZOO-Project format: the package you deploy also runs with other runners that support the CWL standards, from a workstation to cloud and HPC environments.</p>
+            </li>
+          </ul>
+        </div>
+        <figure class="zh-cn-snippet">
+          <figcaption>Simplified example: ndvi-workflow.cwl</figcaption>
+          <pre class="zh-cn-code"><code>cwlVersion: v1.0
+class: Workflow
+requirements:
+  ScatterFeatureRequirement: {}
+inputs:
+  scenes: File[]
+outputs:
+  results:
+    type: File[]
+    outputSource: ndvi/result
+steps:
+  ndvi:
+    run:
+      class: CommandLineTool
+      requirements:
+        DockerRequirement:
+          <span class="zh-cn-comment"># Image and version of the tool</span>
+          dockerPull: ghcr.io/example/ndvi:1.0.0
+      baseCommand: ndvi
+      inputs:
+        scene:
+          type: File
+          inputBinding: {position: 1}
+      outputs:
+        result:
+          type: File
+          outputBinding: {glob: "*.tif"}
+    in:
+      scene: scenes
+    <span class="zh-cn-comment"># One run per scene, in parallel</span>
+    scatter: scene
+    out: [result]</code></pre>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="zh-section" aria-labelledby="dru-runners">
+    <div class="container">
+      <h2 class="zh-h2" id="dru-runners">Choose your workflow engine</h2>
+      <p class="zh-intro zh-muted">The Kernel hands each job to a runner. Pick the one that fits your cluster when you install ZOO-Project-DRU.</p>
+      <div class="zh-blocks">
+        <article class="zh-card">
+          <div class="zh-cn-title-row"><h3 class="zh-card-title">Calrissian</h3><span class="zh-badge">Default</span></div>
+          <p class="zh-small zh-muted">A CWL runner for Kubernetes. Each step of the workflow runs as a container, and the runner links the outputs of one step to the inputs of the next. With dask-gateway deployed next to it, a step can also start its own Dask cluster to spread its work over several workers.</p>
+          <p class="zh-cn-note">Used when no profile is set; add skaffold profile <code>dask</code> for dask-gateway</p>
+          <a class="zh-link" href="https://github.com/ZOO-Project/zoo-calrissian-runner">zoo-calrissian-runner on GitHub →</a>
+        </article>
+        <article class="zh-card">
+          <h3 class="zh-card-title">Argo Workflows</h3>
+          <p class="zh-small zh-muted">Runs the workflow with Argo Workflows. ZOO-Project uses the object storage of the Argo server, so no extra storage has to be deployed.</p>
+          <p class="zh-cn-note">skaffold profile <code>argo</code></p>
+          <a class="zh-link" href="https://github.com/ZOO-Project/zoo-argowf-runner">zoo-argowf-runner on GitHub →</a>
+        </article>
+        <article class="zh-card">
+          <h3 class="zh-card-title">Toil-WES</h3>
+          <p class="zh-small zh-muted">Runs the workflow through a Workflow Execution Service (WES) API.</p>
+          <p class="zh-cn-note">skaffold profile <code>wes</code></p>
+          <a class="zh-link" href="https://github.com/ZOO-Project/zoo-wes-runner">zoo-wes-runner on GitHub →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="zh-section zh-light" aria-labelledby="dru-standards">
+    <div class="container">
+      <h2 class="zh-h2" id="dru-standards">Standards and formats</h2>
+      <div class="zh-standards zh-cn-standards">
+        <ul class="zh-std-list">
+          <li><strong>OGC API – Processes – Part 1: Core 1.0</strong><span>Certified by the OGC. The interface every client uses to list, describe and execute processes.</span></li>
+          <li><strong>OGC API – Processes – Part 2: Deploy, Replace, Undeploy (draft)</strong><span>Implemented by ZOO-Project-DRU and tested in continuous integration with the draft test suite.</span></li>
+          <li><strong>Common Workflow Language (CWL)</strong><span>Application Packages in CWL, including the custom types of the Earth Observation Application Package (EOAP).</span></li>
+        </ul>
+        <article class="zh-cn-talk">
+          <p class="zh-cn-talk-kicker">Open source success story · EOEPCA</p>
+          <h3 class="zh-cn-talk-title">EOEPCA &amp; ZOO-Project</h3>
+          <p>From early partnership to full integration in the processing domain of EOEPCA+.</p>
+          <a class="zh-link" href="https://eoepca.org/resources/zoo-project-successful-integration/">Read the success story →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="zh-section zh-cn-try" aria-labelledby="dru-try">
+    <div class="container">
+      <div class="zh-standards zh-cn-try-grid">
+        <div>
+          <h2 class="zh-h2" id="dru-try">Try it on your cluster</h2>
+          <p>Install the Helm chart on a local cluster to develop and test, then on the cluster that runs your workflows.</p>
+          <div class="zh-actions">
+            <a href="{{ site.Params.docsURL }}kernel/dru.html" class="zh-btn zh-btn-accent">Installation guide</a>
+            <a href="https://artifacthub.io/packages/helm/zoo-project/zoo-project-dru" class="zh-btn zh-btn-light">Helm chart on Artifact Hub</a>
+          </div>
+        </div>
+        <pre class="zh-cn-code"><code><span class="zh-cn-prompt" aria-hidden="true">$</span> helm repo add zoo-project \
+    https://zoo-project.github.io/charts/
+<span class="zh-cn-prompt" aria-hidden="true">$</span> helm upgrade --install zoo-project-dru \
+    zoo-project/zoo-project-dru \
+    --namespace zoo --create-namespace</code></pre>
+      </div>
+    </div>
+  </section>
+
+</div>
+{{ end }}

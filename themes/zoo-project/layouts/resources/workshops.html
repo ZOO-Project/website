@@ -1,201 +1,117 @@
-{{define "main"}}
+{{ define "main" }}
+<div class="zh zh-page zh-p-workshops">
 
-<div class="zoo-default">
-  <div class="container">
-    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
-      <span class="zoo-title "><i class="fa fa-laptop bfs"></i></span>
-    </div>
-    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
-      <h1 class="section-heading">Workshops</h1>
-      <h2 class="sub-heading">ZOO-Project hands on</h2>
-      <div class="well well well-heading">
-	<p class="intnp">This is the <a href="./Welcome">ZOO-Project</a> Open WPS Platform workshops section. It provides a list of materials available online. </p>
+  <section class="zh-hero">
+    <div class="container">
+      <div class="zh-hero-grid">
+        <div>
+          <p class="zh-eyebrow">Resources · Hands-on</p>
+          <h1 class="zh-title">Workshops</h1>
+          <p class="zh-lead">Hands-on material from ZOO-Project workshops, available online. Practical exercises and tutorials to deepen your understanding of the ZOO-Project components.</p>
+          <p class="zh-muted">Pick a workshop below and follow it at your own pace.</p>
+        </div>
+        <div class="zh-card zh-p-workshops-side">
+          <h2 class="zh-h3">At a glance</h2>
+          <ul class="zh-p-workshops-stats">
+            <li><strong>10</strong> workshops online</li>
+            <li><strong>2010–2024</strong> from the first to the latest</li>
+          </ul>
+          <a class="zh-btn zh-btn-primary" href="http://zoo-project.github.io/workshops/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13"></path><path d="M8 12h13"></path><path d="M8 18h13"></path><path d="M3 6h.01"></path><path d="M3 12h.01"></path><path d="M3 18h.01"></path></svg>Open the workshops index</a>
+          <p class="zh-p-workshops-note">All material is released under <a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">CC BY-SA 4.0</a>.</p>
+        </div>
       </div>
     </div>
-  </div>
-</div>
+  </section>
 
-
-<div class="bblocks">
-<div class="container">
-  <div class="row dserv vertical-align">
-   <div class="col-md-12">
-      <div class="col-md-6">
-        <h2 class="din"><a href="http://zoo-project.github.io/workshops/" class="doctoc mtm">Workshops index</a></h2>
-      </div>
-      <div class="col-md-6">
-        <!-- <a href="#" class="btn btn-warning btn-lg pull-right"><i class="fa fa-file-pdf-o"></i> ...</a> -->
+  <section class="zh-section zh-light" aria-labelledby="ws-latest">
+    <div class="container">
+      <h2 class="zh-h2" id="ws-latest">Latest workshops</h2>
+      <p class="zh-intro">The most recent material, from 2022 to 2024. Start here.</p>
+      <div class="zh-grid zh-p-workshops-latest">
+        <article class="zh-card">
+          <div class="zh-p-workshops-logo"><img src="{{ "images/conferences/foss4g-europe-2024.svg" | relURL }}" alt="" width="150" height="128" loading="lazy"></div>
+          <span class="zh-p-workshops-year">2024</span>
+          <h3 class="zh-p-workshops-name">FOSS4G Europe</h3>
+          <p class="zh-p-workshops-place"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Tartu, Estonia</p>
+          <a class="zh-btn zh-btn-outline" href="https://zoo-project.github.io/workshops/2024/foss4g-europe/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M2 20h20"></path></svg>Open the 2024 workshop</a>
+        </article>
+        <article class="zh-card">
+          <div class="zh-p-workshops-logo"><img src="{{ "images/ogc-logo-h.png" | relURL }}" alt="" width="150" height="52" loading="lazy"></div>
+          <span class="zh-p-workshops-year">2023</span>
+          <h3 class="zh-p-workshops-name">OGC Member Meeting</h3>
+          <a class="zh-btn zh-btn-outline" href="https://zoo-project.github.io/workshops/2023/ogc-member-meeting/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M2 20h20"></path></svg>Open the 2023 workshop</a>
+        </article>
+        <article class="zh-card">
+          <div class="zh-p-workshops-logo"><img src="{{ "images/conferences/foss4g-2022.png" | relURL }}" alt="" width="560" height="266" loading="lazy"></div>
+          <span class="zh-p-workshops-year">2022</span>
+          <h3 class="zh-p-workshops-name">FOSS4G</h3>
+          <p class="zh-p-workshops-place"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Florence, Italy</p>
+          <a class="zh-btn zh-btn-outline" href="https://zoo-project.github.io/workshops/2022/index.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M2 20h20"></path></svg>Open the 2022 workshop</a>
+        </article>
       </div>
     </div>
-   </div>
-  </div>
+  </section>
 
-</div>
-
-<div class="container">
-<div class="row mtpm">
-
-	<div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="//2024.europe.foss4g.org/downloads/FOSS4GE_light_logo_with_triangle.svg" style="padding-top:15px;padding-bottom:15px;max-width: 270px;max-height:170px;">
-              <div class="caption text-center">
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2024/foss4g-europe/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2024</a></p>
-            </div>
-          </div>
-        </div>
-
-
-	<div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="//52north.org/wp-content/uploads/2023/02/mm-banner-web.jpg" style="padding-top:15px;padding-bottom:15px;max-width: 270px;max-height:500px;">
-              <div class="caption text-center">
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2023/ogc-member-meeting/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2023</a></p>
-            </div>
-          </div>
-        </div>
-
-	<div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="//2022.foss4g.org/img/logo/foss4g2022_logo_marketing.png" style="padding-top:15px;padding-bottom:15px;max-width: 300px;max-height:500px;">
-              <div class="caption text-center">
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2022/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2022</a></p>
-            </div>
-          </div>
-        </div>
-
-	<div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="//2017.foss4g.org/images/rectangle_color_150_350.png" style="padding-top:15px;padding-bottom:15px;max-width: 350px;max-height:500px;">
-              <div class="caption text-center">
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2017/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2017</a></p>
-            </div>
-          </div>
-        </div>
-
-	<div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="//2016.foss4g.org/files/foss4g/layout/foss4g-logo_07.png" style="padding-top:35px;padding-bottom:35px;max-width: 350px;max-height:500px;">
-              <div class="caption text-center">
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2016/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2016</a></p>
-            </div>
-          </div>
-        </div>
-
-	<div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="../../images/foss4g-seoul-2015.jpg">
-              <div class="caption text-center">
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2015/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2015</a></p>
-            </div>
-          </div>
-        </div>
-
-	<div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="../../images/foss4g-pdx-2014.jpg" class="img-responsive" />
-              <div class="caption text-center">             
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2014/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2014</a></p>
-            </div>
-          </div>
-        </div>
-
-
-	<div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="../../images/foss4g-nth-2013.jpg" class="img-responsive" />
-              <div class="caption text-center">                
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2013/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2013</a></p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="http://zoo-project.github.io/workshops/_images/foss4gcee2012.png" class="img-responsive" style="padding-top:40px;padding-bottom:40px;max-width: 350px;max-height:500px;" />
-              <div class="caption text-center">
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2012/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2012</a></p>         
-            </div>
-          </div>
-        </div>
-
-        <div class="col-xs-12 col-sm-4 col-md-4">
-          <div class="thumbnail">
-            <img src="../../images/foss4g-jp-2010.jpg" class="img-responsive" />
-              <div class="caption text-center">
-                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2010/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2010</a></p>         
-            </div>
-          </div>
-        </div>
-	</div>
+  <section class="zh-section" aria-labelledby="ws-earlier">
+    <div class="container">
+      <h2 class="zh-h2" id="ws-earlier">Earlier workshops</h2>
+      <p class="zh-intro zh-p-workshops-warning"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"></path><path d="M12 10v4"></path><path d="M12 17.5v.5"></path></svg>Material from 2010 to 2017, newest first. It was written for earlier ZOO-Project releases, so some steps may differ from the current version.</p>
+      <ul class="zh-p-workshops-old">
+        <li><a class="zh-p-workshops-tile" href="https://zoo-project.github.io/workshops/2017/index.html"><span class="zh-p-workshops-logo"><img src="{{ "images/conferences/foss4g-2017.png" | relURL }}" alt="" width="408" height="167" loading="lazy"></span><span class="zh-p-workshops-body"><span class="zh-p-workshops-year">2017</span><span class="zh-p-workshops-name">FOSS4G</span><span class="zh-p-workshops-place">Boston, USA</span><span class="zh-p-workshops-cta">Open the workshop&nbsp;→</span></span></a></li>
+        <li><a class="zh-p-workshops-tile" href="https://zoo-project.github.io/workshops/2016/index.html"><span class="zh-p-workshops-logo"><img src="{{ "images/conferences/foss4g-2016.png" | relURL }}" alt="" width="560" height="168" loading="lazy"></span><span class="zh-p-workshops-body"><span class="zh-p-workshops-year">2016</span><span class="zh-p-workshops-name">FOSS4G</span><span class="zh-p-workshops-place">Bonn, Germany</span><span class="zh-p-workshops-cta">Open the workshop&nbsp;→</span></span></a></li>
+        <li><a class="zh-p-workshops-tile" href="https://zoo-project.github.io/workshops/2015/index.html"><span class="zh-p-workshops-logo"><img src="{{ "images/conferences/foss4g-2015.png" | relURL }}" alt="" width="300" height="150" loading="lazy"></span><span class="zh-p-workshops-body"><span class="zh-p-workshops-year">2015</span><span class="zh-p-workshops-name">FOSS4G</span><span class="zh-p-workshops-place">Seoul, South Korea</span><span class="zh-p-workshops-cta">Open the workshop&nbsp;→</span></span></a></li>
+        <li><a class="zh-p-workshops-tile" href="https://zoo-project.github.io/workshops/2014/index.html"><span class="zh-p-workshops-logo"><img src="{{ "images/conferences/foss4g-2014.png" | relURL }}" alt="" width="276" height="372" loading="lazy"></span><span class="zh-p-workshops-body"><span class="zh-p-workshops-year">2014</span><span class="zh-p-workshops-name">FOSS4G</span><span class="zh-p-workshops-place">Portland, USA</span><span class="zh-p-workshops-cta">Open the workshop&nbsp;→</span></span></a></li>
+        <li><a class="zh-p-workshops-tile" href="https://zoo-project.github.io/workshops/2013/index.html"><span class="zh-p-workshops-logo"><img src="{{ "images/conferences/foss4g-2013.png" | relURL }}" alt="" width="500" height="300" loading="lazy"></span><span class="zh-p-workshops-body"><span class="zh-p-workshops-year">2013</span><span class="zh-p-workshops-name">FOSS4G</span><span class="zh-p-workshops-place">Nottingham, UK</span><span class="zh-p-workshops-cta">Open the workshop&nbsp;→</span></span></a></li>
+        <li><a class="zh-p-workshops-tile" href="https://zoo-project.github.io/workshops/2012/index.html"><span class="zh-p-workshops-logo"><img src="{{ "images/conferences/foss4g-cee-2012.png" | relURL }}" alt="" width="551" height="150" loading="lazy"></span><span class="zh-p-workshops-body"><span class="zh-p-workshops-year">2012</span><span class="zh-p-workshops-name">FOSS4G-CEE</span><span class="zh-p-workshops-place">Prague, Czech Republic</span><span class="zh-p-workshops-cta">Open the workshop&nbsp;→</span></span></a></li>
+        <li><a class="zh-p-workshops-tile" href="https://zoo-project.github.io/workshops/2010/index.html"><span class="zh-p-workshops-logo"><img src="{{ "images/conferences/foss4g-2010.jpg" | relURL }}" alt="" width="360" height="150" loading="lazy"></span><span class="zh-p-workshops-body"><span class="zh-p-workshops-year">2010</span><span class="zh-p-workshops-name">FOSS4G</span><span class="zh-p-workshops-place">Barcelona, Spain</span><span class="zh-p-workshops-cta">Open the workshop&nbsp;→</span></span></a></li>
+      </ul>
     </div>
+  </section>
 
+  <section class="zh-section zh-dark" aria-labelledby="ws-license">
+    <div class="container">
+      <div class="zh-p-workshops-band">
+        <div>
+          <h2 class="zh-h2" id="ws-license">Free to reuse and adapt</h2>
+          <p>These documents are released under the Creative Commons Attribution-ShareAlike 4.0 International Public License (CC BY-SA 4.0). Share and adapt them, as long as you credit the authors and keep the same license.</p>
+        </div>
+        <a class="zh-btn zh-btn-light" href="https://creativecommons.org/licenses/by-sa/4.0/legalcode">Read the license</a>
+      </div>
+    </div>
+  </section>
 
-<div class="paper">
+  <section class="zh-section zh-light" aria-labelledby="ws-more">
+    <div class="container">
+      <h2 class="zh-h2" id="ws-more">Keep learning</h2>
+      <p class="zh-intro">The workshops pair well with the reference documentation and the slides from our talks.</p>
+      <div class="zh-grid">
+        <article class="zh-card">
+          <span class="zh-p-workshops-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></span>
+          <h3 class="zh-h3">User guide</h3>
+          <p class="zh-small">The official documentation, from installation to advanced API usage.</p>
+          <a class="zh-link" href="../../resources/userguide/">Read the user guide&nbsp;→</a>
+        </article>
+        <article class="zh-card">
+          <span class="zh-p-workshops-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8"></path><path d="M12 17v4"></path></svg></span>
+          <h3 class="zh-h3">Presentations</h3>
+          <p class="zh-small">Slides from ZOO-Project presentations at conferences and events.</p>
+          <a class="zh-link" href="../../resources/presentation/">See the presentations&nbsp;→</a>
+        </article>
+        <article class="zh-card">
+          <span class="zh-p-workshops-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"></path><path d="M8 6l-6 6 6 6"></path></svg></span>
+          <h3 class="zh-h3">Examples</h3>
+          <p class="zh-small">From simple demonstrations to advanced ZOO-Services, with their source code.</p>
+          <a class="zh-link" href="../../resources/examples/">See the examples&nbsp;→</a>
+        </article>
+        <article class="zh-card">
+          <span class="zh-p-workshops-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span>
+          <h3 class="zh-h3">Contributor guide</h3>
+          <p class="zh-small">Find out how to contribute to ZOO-Project.</p>
+          <a class="zh-link" href="{{ site.Params.docsURL }}contribute/index.html">Read the contributor guide&nbsp;→</a>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <div class="container mbp">
-
-<div class="row mtp">
-
-
-
-
-
-<div class="well text-center mtm">
-         <h2 class="ccic">C <span>cba</span></h2>
-         <p class="spg">These documents are released under the Creative Commons Attribution-ShareAlike 4.0 International Public License (<a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode" target="_blank">CC-BY-SA</a>).</p>
 </div>
-
-</div>
-
-
-  </div>
-</div>
-
-
-    <div class="bblocks">
- <div class="container">
-  <div class="row tserv">
-   <div class="col-md-12 text-center">
-      <h1 class="stw"><a href="http://zoo-project.org/docs/contribute/index.html">Contributor Guide</a></h1>
-     </div>
-   </div>
-</div>
-</div>            
-<script>
-$(function(){
-var shrinkHeader = 80;
-$(window).scroll(function() {
-	var scroll = getCurrentScroll();
-	if ( scroll >= shrinkHeader ) {
-		$('.navbar-brand').addClass('navbar-shrink');
-		$('.navbar-inverse').addClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"0 0 0 15px"});
-		$(".sun").show();
-	$('.navbar-lower').addClass('navbarlower-colored');
-	}
-	else{
-		$('.navbar-brand').removeClass('navbar-shrink');
-		$('.navbar-inverse').removeClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"25px 0 0 25px"});
-		$(".sun").hide();
-		$('.navbar-lower').removeClass('navbarlower-colored');
-	}
-});
-function getCurrentScroll() {
-	return window.pageYOffset;
-	}
-});
-
-$('.navbar-lower').affix({
-  offset: {top: 60}
-});	
-$('[data-toggle="tooltip"]').tooltip();
-
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-22830578-1');
-</script>
-
 {{ end }}

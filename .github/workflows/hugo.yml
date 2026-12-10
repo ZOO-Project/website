@@ -6,8 +6,16 @@ on:
   push:
     branches: ["main"]
 
-  # Allows you to run this workflow manually from the Actions tab
+  # Allows you to run this workflow manually from the Actions tab.
+  # Run from a branch other than the default one, it also builds the
+  # documentation of a branch of <owner>/ZOO-Project, serves it at <site>/docs/
+  # and points the site's documentation links to it.
   workflow_dispatch:
+    inputs:
+      docs_ref:
+        description: "Branch of <owner>/ZOO-Project whose documentation to preview at <site>/docs/ (leave empty, or run from the default branch, to link to the published documentation)"
+        required: false
+        default: "docs/savanna-theme"
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
@@ -46,15 +54,69 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+      - name: Choose the documentation to link to
+        id: docs
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          DOCS_REPOSITORY: ${{ github.repository_owner }}/ZOO-Project
+          DOCS_REF: ${{ inputs.docs_ref }}
+          GIT_TERMINAL_PROMPT: "0"
+        run: |
+          if [[ "$GITHUB_REF_NAME" == "$DEFAULT_BRANCH" || -z "$DOCS_REF" ]]; then
+            echo "Linking to the published documentation."
+            echo "build=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if ! git ls-remote --exit-code "https://github.com/$DOCS_REPOSITORY.git" "refs/heads/$DOCS_REF" > /dev/null; then
+            echo "::warning::$DOCS_REPOSITORY has no branch $DOCS_REF: previewing the documentation of its default branch."
+            DOCS_REF=""
+          fi
+          echo "Previewing the documentation of $DOCS_REPOSITORY ${DOCS_REF:-(default branch)}."
+          {
+            echo "build=true"
+            echo "repository=$DOCS_REPOSITORY"
+            echo "ref=$DOCS_REF"
+          } >> "$GITHUB_OUTPUT"
+      - name: Check out the documentation sources
+        if: steps.docs.outputs.build == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ steps.docs.outputs.repository }}
+          ref: ${{ steps.docs.outputs.ref }}
+          path: .zoo-project
+      - name: Build the documentation
+        if: steps.docs.outputs.build == 'true'
+        working-directory: .zoo-project
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}/
+        run: |
+          # Same steps as ZOO-Project's documentation-ci.yml, with the
+          # documentation's "Website" link pointing back to this preview.
+          docker run --rm -v "$PWD/docs:/docs" sphinxdoc/sphinx:6.2.0 \
+            make html SPHINXOPTS="-D html_theme_options.website_url=$SITE_URL"
+          sudo chown -R "$(id -u):$(id -g)" docs/_build
+          docker run --rm -v "$PWD/zoo-project/zoo-kernel:/data" hrektts/doxygen doxygen
+          cp -r zoo-project/zoo-kernel/html docs/_build/html/C_API
+          npm install -g jsdoc ink-docstrap taffydb
+          (cd zoo-project/zoo-client/lib/js/wps-client &&
+            jsdoc *js -R ../../../../../README.md -t "$(npm root -g)/ink-docstrap/template")
+          cp -r zoo-project/zoo-client/lib/js/wps-client/out docs/_build/html/JS_API
       - name: Install Node.js dependencies
         run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
       - name: Build with Hugo
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
+          BUILD_DOCS: ${{ steps.docs.outputs.build }}
         run: |
+          if [[ "$BUILD_DOCS" == "true" ]]; then
+            export HUGO_PARAMS_DOCSURL="${{ steps.pages.outputs.base_url }}/docs/"
+          fi
           hugo \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Add the documentation preview to the site
+        if: steps.docs.outputs.build == 'true'
+        run: cp -r .zoo-project/docs/_build/html public/docs
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

@@ -1,243 +1,156 @@
 {{ define "main" }}
-<div class="zoo-default">
-  <div class="container">
-    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
-      <span class="zoo-title "><i class="fa fa-download bfs"></i></span>
-    </div>
-    <div class="col-xs-12 col-sm-10 col-lg-10 text-center">	
-      <h1 class="section-heading">Download</h1>
-      <h2 class="sub-heading">ZOO-Project source code</h2>
-      <div class="well well well-heading">
-	<p class="intnp">Welcome to the <a href="http://zoo-project.org">ZOO-Project</a> download section. Feel free to download a free and <a href="#license">open source</a> copy of the latest main branch. You can also use previous <a href="http://zoo-project.org">ZOO-Project</a> versions at your own risks.</p>
+<div class="zh zh-page zh-p-download">
+
+  <section class="zh-hero">
+    <div class="container">
+      <div class="zh-hero-grid">
+        <div>
+          <p class="zh-eyebrow">Resources · Source code</p>
+          <h1 class="zh-title">Download <span class="zh-p-download-nowrap">ZOO-Project</span></h1>
+          <p class="zh-lead">Get a free and <a href="#license">open source</a> copy of ZOO-Project. The main branch on GitHub is tested on every change and is the recommended way to start.</p>
+          <p class="zh-muted">Older releases stay available below, at your own risk.</p>
+        </div>
+        <div class="zh-card zh-p-download-side">
+          <h2 class="zh-h3">Clone the main branch</h2>
+          <div class="zh-p-download-cmd">
+            <code tabindex="0"><span class="zh-p-download-prompt" aria-hidden="true">$ </span>git clone https://github.com/ZOO-Project/ZOO-Project.git</code>
+            <button type="button" class="zh-p-download-copy" data-copy="git clone https://github.com/ZOO-Project/ZOO-Project.git" aria-label="Copy the command" hidden>
+              <svg class="zh-p-download-icon-copy" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg>
+              <svg class="zh-p-download-icon-done" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg>
+            </button>
+            <span class="sr-only" role="status" id="zh-p-download-copied"></span>
+          </div>
+          <div class="zh-p-download-builds">
+            <span class="zh-p-download-builds-label">Build tests</span>
+            <a class="zh-pill" href="https://ci.appveyor.com/project/djay/trunk-t67ri">GNU/Linux <img src="https://ci.appveyor.com/api/projects/status/ckac8aknpct5o3yx?svg=true" alt="build status" width="106" height="20"></a>
+            <a class="zh-pill" href="https://ci.appveyor.com/project/djay/trunk-hp3tw">Windows <img src="https://ci.appveyor.com/api/projects/status/fwv8gggmhs2x27ta?svg=true" alt="build status" width="97" height="20"></a>
+          </div>
+          <p class="zh-small">Using the latest main branch from GitHub is safe and healthy.</p>
+        </div>
       </div>
     </div>
-  </div>
-</div>
+  </section>
 
-<div class="bblock">
-  <h1 class="section-heading-w">Latest</h1>
-  <div class="container">
-   <div class="row">
-    <div class="col-xs-12 col-sm-6 col-lg-6 text-center">
-      <h2><i class="fa fa-code"></i> Download latest source code</h2>
-<pre class="language-powershell"><code>#!sh
-git clone https://github.com/ZOO-Project/ZOO-Project.git</code></pre>
+  <section class="zh-section zh-light" aria-labelledby="dl-latest">
+    <div class="container">
+      <h2 class="zh-h2" id="dl-latest">Latest release</h2>
+      <p class="zh-intro">A packaged archive of the source code, for when you cannot use Git.</p>
+      <div class="zh-p-download-release">
+        <div>
+          <p class="zh-eyebrow">Release</p>
+          <p class="zh-p-download-version"><span class="zh-p-download-nowrap">ZOO-Project</span> <span class="zh-p-download-nowrap">2.1.0</span></p>
+          <a class="zh-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-2.1.0:-Notes">Read the release notes&nbsp;→</a>
+        </div>
+        <div class="zh-actions">
+          <a class="zh-btn zh-btn-primary" href="https://github.com/ZOO-Project/ZOO-Project/archive/refs/tags/rel-2.1.0.tar.gz"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg>zoo-project-2.1.0.tar.gz</a>
+          <a class="zh-btn zh-btn-outline" href="https://github.com/ZOO-Project/ZOO-Project/archive/refs/tags/rel-2.1.0.zip"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg>zoo-project-2.1.0.zip</a>
+        </div>
+      </div>
     </div>
-    <div class="col-xs-12 col-sm-3 col-lg-3 text-center">
-      <h2>ZOO-Project-2.1.0-rc1</h2>
-        <ul class="list-unstyled mtp">
-         <li class="mtp"><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-2.1.0:-Notes" target="_blank">Release notes</a></li>
-         <li class="mtp"><i class="fa fa-file-archive-o"></i> <a href="https://github.com/ZOO-Project/ZOO-Project/archive/refs/tags/rel-2.1.0.tar.gz">zoo-project-2.1.0.tar.gz</a></li>
-         <li class="mtp"><i class="fa fa-file-archive-o"></i> <a href="https://github.com/ZOO-Project/ZOO-Project/archive/refs/tags/rel-2.1.0.zip">zoo-project-2.1.0.zip</a></li>
-        </ul>
+  </section>
+
+  <section class="zh-section" aria-labelledby="dl-previous">
+    <div class="container">
+      <h2 class="zh-h2" id="dl-previous">Previous releases</h2>
+      <p class="zh-intro zh-p-download-warning"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"></path><path d="M12 10v4"></path><path d="M12 17.5v.5"></path></svg>Older versions may show unexpected behaviour or bugs. Use them only if you need a specific version.</p>
+      <div class="zh-table-wrap" role="region" aria-labelledby="dl-previous" tabindex="0">
+        <table class="zh-table">
+          <thead>
+            <tr><th scope="col">Version</th><th scope="col">Archives</th><th scope="col">Release candidates</th><th scope="col">Links</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">2.0.0</th>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-2.0.0/zoo-project-2.0.0.tar.bz2"><span class="sr-only">zoo-project-2.0.0</span>.tar.bz2</a> · <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-2.0.0/zoo-project-2.0.0.zip"><span class="sr-only">zoo-project-2.0.0</span>.zip</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-2.0.0-rc1"><span class="sr-only">2.0.0-</span>rc1</a>, <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-2.0.0-rc2"><span class="sr-only">2.0.0-</span>rc2</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-2.0.0:-Notes">Release notes<span class="sr-only"> 2.0.0</span></a> · <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-2.0.0">GitHub tag<span class="sr-only"> 2.0.0</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">1.9.0</th>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.9.0/zoo-project-1.9.0.tar.bz2"><span class="sr-only">zoo-project-1.9.0</span>.tar.bz2</a> · <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.9.0/zoo-project-1.9.0.zip"><span class="sr-only">zoo-project-1.9.0</span>.zip</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.9.0-rc1"><span class="sr-only">1.9.0-</span>rc1</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.9.0:-Notes">Release notes<span class="sr-only"> 1.9.0</span></a> · <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.9.0">GitHub tag<span class="sr-only"> 1.9.0</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">1.8.0</th>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.8.0/zoo-project-1.8.0.tar.bz2"><span class="sr-only">zoo-project-1.8.0</span>.tar.bz2</a> · <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.8.0/zoo-project-1.8.0.zip"><span class="sr-only">zoo-project-1.8.0</span>.zip</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.8.0-rc1"><span class="sr-only">1.8.0-</span>rc1</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.8.0:-Notes">Release notes<span class="sr-only"> 1.8.0</span></a> · <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.8.0">GitHub tag<span class="sr-only"> 1.8.0</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">1.7.0</th>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.7.0/zoo-project-1.7.0.tar.bz2"><span class="sr-only">zoo-project-1.7.0</span>.tar.bz2</a> · <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.7.0/zoo-project-1.7.0.zip"><span class="sr-only">zoo-project-1.7.0</span>.zip</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.7.0-rc1"><span class="sr-only">1.7.0-</span>rc1</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.7.0:-Notes">Release notes<span class="sr-only"> 1.7.0</span></a> · <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.7.0">GitHub tag<span class="sr-only"> 1.7.0</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">1.6.0</th>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.6.0/zoo-project-1.6.0.tar.bz2"><span class="sr-only">zoo-project-1.6.0</span>.tar.bz2</a> · <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.6.0/zoo-project-1.6.0.zip"><span class="sr-only">zoo-project-1.6.0</span>.zip</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.6.0-rc1"><span class="sr-only">1.6.0-</span>rc1</a>, <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.6.0-rc2"><span class="sr-only">1.6.0-</span>rc2</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.6.0:-Notes">Release notes<span class="sr-only"> 1.6.0</span></a> · <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.6.0">GitHub tag<span class="sr-only"> 1.6.0</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">1.5.0</th>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.5.0/zoo-project-1.5.0.tar.bz2"><span class="sr-only">zoo-project-1.5.0</span>.tar.bz2</a> · <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.5.0/zoo-project-1.5.0.zip"><span class="sr-only">zoo-project-1.5.0</span>.zip</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.5.0-rc1"><span class="sr-only">1.5.0-</span>rc1</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.5.0:-Notes">Release notes<span class="sr-only"> 1.5.0</span></a> · <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.5.0">GitHub tag<span class="sr-only"> 1.5.0</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">1.4.0</th>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.4.0/zoo-project-1.4.0.tar.bz2"><span class="sr-only">zoo-project-1.4.0</span>.tar.bz2</a> · <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.4.0/zoo-project-1.4.0.zip"><span class="sr-only">zoo-project-1.4.0</span>.zip</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.4.0-rc1"><span class="sr-only">1.4.0-</span>rc1</a></td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.4.0:-Notes">Release notes<span class="sr-only"> 1.4.0</span></a> · <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.4.0">GitHub tag<span class="sr-only"> 1.4.0</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">1.3.0</th>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.3.0/zoo-project-1.3.0.tar.bz2"><span class="sr-only">zoo-project-1.3.0</span>.tar.bz2</a> · <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.3.0/zoo-project-1.3.0.zip"><span class="sr-only">zoo-project-1.3.0</span>.zip</a></td>
+              <td class="zh-muted">none</td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.3.0:-Notes">Release notes<span class="sr-only"> 1.3.0</span></a> · <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.3.0">GitHub tag<span class="sr-only"> 1.3.0</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">1.2.0</th>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.2.0/zoo-project-1.2.0.tar.bz2"><span class="sr-only">zoo-project-1.2.0</span>.tar.bz2</a> · <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.2.0/zoo-project-1.2.0.zip"><span class="sr-only">zoo-project-1.2.0</span>.zip</a></td>
+              <td class="zh-muted">none</td>
+              <td><a href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.2.0:-Notes">Release notes<span class="sr-only"> 1.2.0</span></a> · <a href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.2.0">GitHub tag<span class="sr-only"> 1.2.0</span></a></td>
+            </tr>
+            <tr>
+              <th scope="row">1.0.0</th>
+              <td><a href="http://old-www.zoo-project.org/dl/ZOO-Kernel-1.0.tar.bz2">ZOO-Kernel-1.0.tar.bz2</a> · <a href="http://old-www.zoo-project.org/dl/ZOO-Kernel-1.0.zip"><span class="sr-only">ZOO-Kernel-1.0</span>.zip</a></td>
+              <td class="zh-muted">none</td>
+              <td><a href="http://lists.osgeo.org/pipermail/zoo-discuss/2010-April/000221.html">Reference<span class="sr-only">: 1.0.0 announcement</span></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
-    <div class="col-xs-12 col-sm-3 col-lg-3 text-center">
-      <h2>Build tests</h2>
-        <ul class="list-unstyled mtp">
-         <li class="mtp">GNU/Linux Status: <a href="https://ci.appveyor.com/project/djay/trunk-t67ri" target="_blank"><img src="https://ci.appveyor.com/api/projects/status/ckac8aknpct5o3yx?svg=true" /></a> </li>
-         <li class="mtp">Windows Status: <a href="https://ci.appveyor.com/project/djay/trunk-hp3tw" target="_blank"><img src="https://ci.appveyor.com/api/projects/status/fwv8gggmhs2x27ta?svg=true" /></a> </li>
-        </ul>
+  </section>
+
+  <section class="zh-section zh-dark" id="license" aria-labelledby="dl-license">
+    <div class="container">
+      <div class="zh-p-download-band">
+        <div>
+          <h2 class="zh-h2" id="dl-license">Free to use, free to change</h2>
+          <p>ZOO-Project is released under an MIT/X-11 style license. You can use it, change it and ship it, in open or closed projects.</p>
+        </div>
+        <a class="zh-btn zh-btn-light" href="https://github.com/ZOO-Project/ZOO-Project/blob/main/zoo-project/LICENSE">Read the license file</a>
+      </div>
     </div>
-  </div>
+  </section>
 
-    <div class="alert alert-success mtp text-center">
-    <p><i class="fa fa-thumbs-up green"></i> Using GitHub latest main branch is safe and healthy.</p>
-    </div>
-
- </div>
- </div>
-
-<div class="dblock">
-  <div class="container">
-    <div class="col-lg-12">
-      <h1 class="content-heading  text-center">Releases</h1>
-    <div class="alert alert-warning mtp text-center">
-    <p><i class="fa fa-warning"></i> By using previous release you may be exposed to unexpected behavior or bugs.</p>
-    </div>
-
-<p>
-<h2 id="ZOO-Projectversion2.0.0">ZOO-Project version 2.0.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<p>
-<a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-2.0.0:-Notes"><span class="icon">​</span>Release Notes</a>
-</p>
-<h3 id="Download">Download</h3>
-<h4 id="Archives">Archives</h4>
-<ul><li><strong>ZOO-Project Release 2.0.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-2.0.0/zoo-project-2.0.0.tar.bz2"><span class="icon">​</span>zoo-project-2.0.0.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-2.0.0/zoo-project-2.0.0.zip"><span class="icon">​</span>zoo-project-2.0.0.zip</a></strong>
-</li><li>ZOO-Project Release 2.0.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-2.0.0-rc1/zoo-project-2.0.0-rc1.tar.bz2"><span class="icon">​</span>zoo-project-2.0.0-rc1.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-2.0.0-rc1/zoo-project-2.0.0-rc1.zip"><span class="icon">​</span>zoo-project-2.0.0-rc1.zip</a>
-</li><li>ZOO-Project Release 2.0.0-rc2: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-2.0.0-rc2/zoo-project-2.0.0-rc2.tar.bz2"><span class="icon">​</span>zoo-project-2.0.0-rc2.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-2.0.0-rc2/zoo-project-2.0.0-rc2.zip"><span class="icon">​</span>zoo-project-2.0.0-rc2.zip</a>
-</li></ul><h4 id="GitHubTag">GitHub Tag</h4>
-<ul><li><strong>ZOO-Project Release 2.0.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-2.0.0"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-2.0.0</a></strong>
-</li><li>ZOO-Project Release 2.0.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-2.0.0-rc1"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-2.0.0-rc1</a>
-</li><li>ZOO-Project Release 2.0.0-rc2: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-2.0.0-rc2"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-2.0.0-rc2</a>
-</div>
-</li></ul>
-<h2 id="ZOO-Projectversion1.9.0">ZOO-Project version 1.9.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<p>
-<a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.9.0:-Notes"><span class="icon">​</span>Release Notes</a>
-</p>
-<h3 id="Download">Download</h3>
-<h4 id="Archives">Archives</h4>
-<ul><li><strong>ZOO-Project Release 1.9.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.9.0/zoo-project-1.9.0.tar.bz2"><span class="icon">​</span>zoo-project-1.9.0.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.9.0/zoo-project-1.9.0.zip"><span class="icon">​</span>zoo-project-1.9.0.zip</a></strong>
-</li><li>ZOO-Project Release 1.9.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.9.0-rc1/zoo-project-1.9.0-rc1.tar.bz2"><span class="icon">​</span>zoo-project-1.9.0-rc1.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.9.0-rc1/zoo-project-1.9.0-rc1.zip"><span class="icon">​</span>zoo-project-1.9.0-rc1.zip</a>
-</li></ul><h4 id="GitHubTag">GitHub Tag</h4>
-<ul><li><strong>ZOO-Project Release 1.9.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.9.0"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.9.0</a></strong>
-</li><li>ZOO-Project Release 1.9.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.9.0-rc1"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.9.0-rc1</a>
-</div>
-</li></ul><h2 id="ZOO-Projectversion1.8.0">ZOO-Project version 1.8.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<p>
-<a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.8.0:-Notes"><span class="icon">​</span>Release Notes</a>
-</p>
-<h3 id="Download1">Download</h3>
-<h4 id="Archives1">Archives</h4>
-<ul><li><strong>ZOO-Project Release 1.8.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.8.0/zoo-project-1.8.0.tar.bz2"><span class="icon">​</span>zoo-project-1.8.0.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.8.0/zoo-project-1.8.0.zip"><span class="icon">​</span>zoo-project-1.8.0.zip</a></strong>
-</li><li>ZOO-Project Release 1.8.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.8.0-rc1/zoo-project-1.8.0-rc1.tar.bz2"><span class="icon">​</span>zoo-project-1.8.0-rc1.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.8.0-rc1/zoo-project-1.8.0-rc1.zip"><span class="icon">​</span>zoo-project-1.8.0-rc1.zip</a>
-</li></ul><h4 id="GitHubTag1">GitHub Tag</h4>
-<ul><li><strong>ZOO-Project Release 1.8.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.8.0"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.8.0</a></strong>
-</li><li>ZOO-Project Release 1.8.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.8.0-rc1"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.8.0-rc1</a>
-</div>
-</li></ul><h2 id="ZOO-Projectversion1.7.0">ZOO-Project version 1.7.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<p>
-<a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.7.0:-Notes"><span class="icon">​</span>Release Notes</a>
-</p>
-<h3 id="Download2">Download</h3>
-<h4 id="Archives2">Archives</h4>
-<ul><li><strong>ZOO-Project Release 1.7.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.7.0/zoo-project-1.7.0.tar.bz2"><span class="icon">​</span>zoo-project-1.7.0.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.7.0/zoo-project-1.7.0.zip"><span class="icon">​</span>zoo-project-1.7.0.zip</a></strong>
-</li><li>ZOO-Project Release 1.7.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.7.0-rc1/zoo-project-1.7.0-rc1.tar.bz2"><span class="icon">​</span>zoo-project-1.7.0-rc1.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.7.0-rc1/zoo-project-1.7.0-rc1.zip"><span class="icon">​</span>zoo-project-1.7.0-rc1.zip</a>
-</li></ul><h4 id="GitHubTag2">GitHub Tag</h4>
-<ul><li><strong>ZOO-Project Release 1.7.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.7.0"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.7.0</a></strong>
-</li><li>ZOO-Project Release 1.7.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.7.0-rc1"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.7.0-rc1</a>
-</div>
-</li></ul><h2 id="ZOO-Projectversion1.6.0">ZOO-Project version 1.6.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<p>
-<a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.6.0:-Notes"><span class="icon">​</span>Release Notes</a>
-</p>
-<h3 id="Download3">Download</h3>
-<h4 id="Archives3">Archives</h4>
-<ul><li><strong>ZOO-Project Release 1.6.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.6.0/zoo-project-1.6.0.tar.bz2"><span class="icon">​</span>zoo-project-1.6.0.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.6.0/zoo-project-1.6.0.zip"><span class="icon">​</span>zoo-project-1.6.0.zip</a></strong>
-</li><li>ZOO-Project Release 1.6.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.6.0-rc1/zoo-project-1.6.0-rc2.tar.bz2"><span class="icon">​</span>zoo-project-1.6.0-rc2.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.6.0-rc2/zoo-project-1.6.0-rc2.zip"><span class="icon">​</span>zoo-project-1.6.0-rc2.zip</a>
-</li><li>ZOO-Project Release 1.6.0-rc2: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.6.0-rc2/zoo-project-1.6.0-rc1.tar.bz2"><span class="icon">​</span>zoo-project-1.6.0-rc1.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.6.0-rc2/zoo-project-1.6.0-rc1.zip"><span class="icon">​</span>zoo-project-1.6.0-rc1.zip</a>
-</li></ul><h4 id="GitHubTag3">GitHub Tag</h4>
-<ul><li><strong>ZOO-Project Release 1.6.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.6.0"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.6.0</a></strong>
-</li><li>ZOO-Project Release 1.6.0-rc2: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.6.0-rc2"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.6.0-rc2</a>
-</li><li>ZOO-Project Release 1.6.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.6.0-rc1"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.6.0-rc1</a>
-</div>
-</li></ul><h2 id="ZOO-Projectversion1.5.0">ZOO-Project version 1.5.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<p>
-<a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.5.0:-Notes"><span class="icon">​</span>Release Notes</a>
-</p>
-<h3 id="Download4">Download</h3>
-<h4 id="Archives4">Archives</h4>
-<ul><li><strong>ZOO-Project Release 1.5.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.5.0/zoo-project-1.5.0.tar.bz2"><span class="icon">​</span>zoo-project-1.5.0.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.5.0/zoo-project-1.5.0.zip"><span class="icon">​</span>zoo-project-1.5.0.zip</a></strong>
-</li><li>ZOO-Project Release 1.5.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.5.0-rc1/zoo-project-1.5.0-rc1.tar.bz2"><span class="icon">​</span>zoo-project-1.5.0-rc1.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.5.0-rc1/zoo-project-1.5.0-rc1.zip"><span class="icon">​</span>zoo-project-1.5.0-rc1.zip</a>
-</li></ul><h4 id="GitHubTag4">GitHub Tag</h4>
-<ul><li><strong>ZOO-Project Release 1.5.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.5.0"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.5.0</a></strong>
-</li><li>ZOO-Project Release 1.5.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.5.0-rc1"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.5.0-rc1</a>
-</li></ul></div>
-<h2 id="ZOO-Projectversion1.4.0">ZOO-Project version 1.4.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<p>
-<a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.4.0:-Notes"><span class="icon">​</span>Release Notes</a>
-</p>
-<h3 id="Download5">Download</h3>
-<h4 id="Archives5">Archives</h4>
-<ul><li><strong>ZOO-Project Release 1.4.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.4.0/zoo-project-1.4.0.tar.bz2"><span class="icon">​</span>zoo-project-1.4.0.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.4.0/zoo-project-1.4.0.zip"><span class="icon">​</span>zoo-project-1.4.0.zip</a></strong>
-</li><li>ZOO-Project Release 1.4.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.4.0-rc1/zoo-project-1.4.0-rc1.tar.bz2"><span class="icon">​</span>zoo-project-1.4.0-rc1.tar.bz2</a> | <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.4.0-rc1/zoo-project-1.4.0-rc1.zip"><span class="icon">​</span>zoo-project-1.4.0-rc1.zip</a>
-</li></ul><h4 id="GitHubTag5">GitHub Tag</h4>
-<ul><li><strong>ZOO-Project Release 1.4.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.4.0"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.4.0</a></strong>
-</li><li>ZOO-Project Release 1.4.0-rc1: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.4.0-rc1"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.4.0-rc1</a>
-</li></ul></div>
-<h2 id="ZOO-Projectversion1.3.0">ZOO-Project version 1.3.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<p>
-<a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.3.0:-Notes"><span class="icon">​</span>Release Notes</a>
-</p>
-<h3 id="Download6">Download</h3>
-<h4 id="Archives6">Archives</h4>
-<ul><li><strong>ZOO-Project Release 1.3.0: <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.3.0/zoo-project-1.3.0.tar.bz2">zoo-project-1.3.0.tar.bz2</a> | <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.3.0/zoo-project-1.3.0.zip">zoo-project-1.3.0.zip</a></strong>
-</li></ul><h4 id="GitHubTag6">GitHub Tag</h4>
-<ul><li><strong>ZOO-Project Release 1.3.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.3.0"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.3.0</a></strong>
-</li></ul></div>
-<h2 id="ZOO-Projectversion1.2.0">ZOO-Project version 1.2.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<p>
-<a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/wiki/Release:-1.2.0:-Notes"><span class="icon">​</span>Release Notes</a>
-</p>
-<h3 id="Download7">Download</h3>
-<h4 id="Archives7">Archives</h4>
-<ul><li><strong>ZOO-Project Release 1.2.0: <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.2.0/zoo-project-1.2.0.tar.bz2">zoo-project-1.2.0.tar.bz2</a> | <a href="https://github.com/ZOO-Project/ZOO-Project/releases/download/rel-1.2.0/zoo-project-1.2.0.zip">zoo-project-1.2.0.zip</a></strong>
-</li></ul><h4 id="GitHubTag7">GitHub Tag</h4>
-<ul><li><strong>ZOO-Project Release 1.2.0: <a class="ext-link" href="https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.2.0"><span class="icon">​</span>https://github.com/ZOO-Project/ZOO-Project/tree/rel-1.2.0</a></strong>
-</div>
-</li></ul><h2 id="ZOO-Projectversion1.0.0">ZOO-Project version 1.0.0</h2>
-<div class="well well-lg" style="color: #97907d;">
-<h3 id="Download8">Download</h3>
-<h4 id="Archives8">Archives</h4>
-<p>
-<a href="http://old-www.zoo-project.org/dl/ZOO-Kernel-1.0.tar.bz2">ZOO-Kernel-1.0.tar.bz2</a> / <a href="http://old-www.zoo-project.org/dl/ZOO-Kernel-1.0.zip">ZOO-Kernel-1.0.zip</a>
-</p>
-<p>
-(<a class="ext-link" href="http://lists.osgeo.org/pipermail/zoo-discuss/2010-April/000221.html"><span class="icon">​</span>Reference</a>)
-</p>
-</div>
-
-</p>
-
-</div>
-</div>
-</div>
-
-<div id="license" class="paper">
- <div class="container text-center">
-   <h1 class="content-heading">License</h1>
-   <div class="well text-center mtp">
-    <p class="spg"><a href="http://zoo-project.org"><i class=""></i> ZOO-Project</a> is released under a MIT/X-11 style license. Please refer to the <a href="http://zoo-project.org/svn/trunk/zoo-project/LICENSE">ZOO-Project license file</a> for more information.</p>
-   </div>
-  </div>
 </div>
 <script>
-$(function(){
-var shrinkHeader = 80;
-$(window).scroll(function() {
-	var scroll = getCurrentScroll();
-	if ( scroll >= shrinkHeader ) {
-		$('.navbar-brand').addClass('navbar-shrink');
-		$('.navbar-inverse').addClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"0 0 0 15px"});
-		$(".sun").show();
-	$('.navbar-lower').addClass('navbarlower-colored');
-	
-	}
-	else{
-		$('.navbar-brand').removeClass('navbar-shrink');
-		$('.navbar-inverse').removeClass('navbar-colored');
-		$('.navbar-nav').css({"margin":"25px 0 0 25px"});
-		$(".sun").hide();
-		$('.navbar-lower').removeClass('navbarlower-colored');
-	
-	}
-});
-function getCurrentScroll() {
-	return window.pageYOffset;
-	}
-});
-
-
-$('.navbar-lower').affix({
-  offset: {top: 60}
-});	
-
-
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-22830578-1');
+(function () {
+  var btn = document.querySelector('.zh-p-download-copy');
+  if (!btn || !navigator.clipboard) return;
+  var status = document.getElementById('zh-p-download-copied');
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    navigator.clipboard.writeText(btn.getAttribute('data-copy')).then(function () {
+      btn.classList.add('is-copied');
+      status.textContent = 'Command copied';
+      setTimeout(function () { btn.classList.remove('is-copied'); status.textContent = ''; }, 2000);
+    });
+  });
+})();
 </script>
-
 {{ end }}

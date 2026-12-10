@@ -4,14 +4,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="{{ .Params.description }}">
 <meta name="author" content="">
-<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/x-icon" href="{{ "favicon.ico" | relURL }}">
 <title>{{ .Title }}</title>
 
-    <link href="../../css/bootstrap.css" rel="stylesheet">
-    <link href="../../css/zoo-project.css" rel="stylesheet">
-    <link href="../../css/ol.min.css" rel="stylesheet">
-    <link href="../../css/prism.css" rel="stylesheet">
+    <link href="{{ "css/bootstrap.css" | relURL }}" rel="stylesheet">
+    {{/* Cache busting: the query string changes whenever zoo-project.css changes. */}}
+    {{ $zooCssVersion := readFile "themes/zoo-project/static/css/zoo-project.css" | md5 }}
+    <link href="{{ "css/zoo-project.css" | relURL }}?v={{ substr $zooCssVersion 0 8 }}" rel="stylesheet">
+    <link href="{{ "css/ol.min.css" | relURL }}" rel="stylesheet">
+    <link href="{{ "css/prism.css" | relURL }}" rel="stylesheet">
     <link href="//fonts.googleapis.com/css?family=Days+One" rel="stylesheet" type="text/css">
     <link href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet"> 
-    <script src="../../js/jquery-1.10.2.js"></script>
+    <script src="{{ "js/jquery-1.10.2.js" | relURL }}"></script>
 </head>
